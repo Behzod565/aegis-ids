@@ -1,0 +1,39 @@
+{
+  "model": "SGDClassifier",
+  "loss": "log_loss",
+  "training_split": "train",
+  "evaluation_split": "validation",
+  "test_split_accessed": false,
+  "training_records": 1976607,
+  "validation_records": 423558,
+  "features": 77,
+  "classes": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "Heartbleed",
+    "Infiltration",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack - Brute Force",
+    "Web Attack - Sql Injection",
+    "Web Attack - XSS"
+  ],
+  "config": {
+    "random_state": 42,
+    "chunk_size": 10000,
+    "alpha": 0.0001,
+    "epochs": 1,
+    "class_weight": null
+  },
+  "python_version": "3.14.10",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.3.3",
+  "scikit_learn_version": "1.9.0",
+  "elapsed_seconds": 650.4635039230016
+}

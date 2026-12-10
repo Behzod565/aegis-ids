@@ -1,0 +1,40 @@
+{
+  "evaluation_split": "validation",
+  "actual_label": "BENIGN",
+  "predicted_label": "BENIGN",
+  "correct": true,
+  "confidence": 0.9993032544434519,
+  "confidence_percent": 99.9303,
+  "top_predictions": [
+    {
+      "class": "BENIGN",
+      "probability": 0.9993032544434519,
+      "probability_percent": 99.9303
+    },
+    {
+      "class": "Bot",
+      "probability": 0.0001959466598760764,
+      "probability_percent": 0.0196
+    },
+    {
+      "class": "DoS slowloris",
+      "probability": 0.00014575180874644108,
+      "probability_percent": 0.0146
+    },
+    {
+      "class": "PortScan",
+      "probability": 7.623456069143538e-05,
+      "probability_percent": 0.0076
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "probability": 6.452938972005739e-05,
+      "probability_percent": 0.0065
+    }
+  ],
+  "feature_count": 77,
+  "model": "phase3_hist_gradient",
+  "model_status": "frozen",
+  "test_split_accessed": false,
+  "limitations": "One validation record only. This is an integration smoke test, not a performance estimate or evidence of external generalization."
+}

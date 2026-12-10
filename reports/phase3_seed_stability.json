@@ -1,0 +1,29 @@
+{
+  "model": "HistGradientBoostingClassifier",
+  "experiments": [
+    {
+      "seed": 42,
+      "accuracy": 0.994107064439817,
+      "macro_f1": 0.8460261504036538,
+      "weighted_f1": 0.9943348100976028
+    },
+    {
+      "seed": 43,
+      "accuracy": 0.9971621360002644,
+      "macro_f1": 0.8300306578613367,
+      "weighted_f1": 0.9974017938155461
+    },
+    {
+      "seed": 44,
+      "accuracy": 0.9958116716010558,
+      "macro_f1": 0.8220064355473332,
+      "weighted_f1": 0.996158329543523
+    }
+  ],
+  "macro_f1_mean": 0.8326877479374413,
+  "macro_f1_population_std": 0.009984380174356914,
+  "macro_f1_min": 0.8220064355473332,
+  "macro_f1_max": 0.8460261504036538,
+  "validation_records": 423558,
+  "test_split_accessed": false
+}

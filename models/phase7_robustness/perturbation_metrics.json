@@ -1,0 +1,191 @@
+{
+  "experiment": "Phase 7 controlled feature perturbation",
+  "model": "HistGradientBoostingClassifier",
+  "evaluation_split": "validation",
+  "training_performed": false,
+  "test_split_accessed": false,
+  "random_seed": 42,
+  "numeric_features": [
+    "min_seg_size_forward",
+    "Init_Win_bytes_forward",
+    "Bwd Packet Length Min",
+    "Fwd IAT Min"
+  ],
+  "relative_levels": [
+    0.05,
+    0.1
+  ],
+  "destination_port_alternatives": [
+    80,
+    443,
+    8080
+  ],
+  "methodology": "One feature changed per scenario. Four nonnegative numerical features receive relative perturbations. Destination Port is separately set to fixed alternative values. These are synthetic sensitivity tests, not realistic traffic transformations.",
+  "python_version": "3.14.10",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.3.3",
+  "sklearn_version": "1.9.0",
+  "elapsed_seconds": 13866.1,
+  "results": {
+    "clean": {
+      "scenario": "clean",
+      "records": 423558,
+      "accuracy": 0.994107064439817,
+      "macro_f1": 0.8460261504036538,
+      "weighted_f1": 0.9943348100976028,
+      "prediction_flip_rate": null
+    },
+    "min_seg_size_forward_minus_5pct": {
+      "scenario": "min_seg_size_forward_minus_5pct",
+      "records": 423558,
+      "accuracy": 0.994107064439817,
+      "macro_f1": 0.8460261504036538,
+      "weighted_f1": 0.9943348100976028,
+      "prediction_flip_rate": 0.0
+    },
+    "min_seg_size_forward_plus_5pct": {
+      "scenario": "min_seg_size_forward_plus_5pct",
+      "records": 423558,
+      "accuracy": 0.994107064439817,
+      "macro_f1": 0.8460261504036538,
+      "weighted_f1": 0.9943348100976028,
+      "prediction_flip_rate": 0.0
+    },
+    "min_seg_size_forward_minus_10pct": {
+      "scenario": "min_seg_size_forward_minus_10pct",
+      "records": 423558,
+      "accuracy": 0.9938449987959146,
+      "macro_f1": 0.8544175540976326,
+      "weighted_f1": 0.994019628683559,
+      "prediction_flip_rate": 0.0022051289315748964
+    },
+    "min_seg_size_forward_plus_10pct": {
+      "scenario": "min_seg_size_forward_plus_10pct",
+      "records": 423558,
+      "accuracy": 0.9940031825629547,
+      "macro_f1": 0.8446792545381417,
+      "weighted_f1": 0.9942374424902325,
+      "prediction_flip_rate": 0.00016526662228077383
+    },
+    "Init_Win_bytes_forward_minus_5pct": {
+      "scenario": "Init_Win_bytes_forward_minus_5pct",
+      "records": 423558,
+      "accuracy": 0.9941708101369824,
+      "macro_f1": 0.8197962626589376,
+      "weighted_f1": 0.9942888838152636,
+      "prediction_flip_rate": 0.0012371387153589355
+    },
+    "Init_Win_bytes_forward_plus_5pct": {
+      "scenario": "Init_Win_bytes_forward_plus_5pct",
+      "records": 423558,
+      "accuracy": 0.9950868594147673,
+      "macro_f1": 0.8283112341835602,
+      "weighted_f1": 0.9954864201981166,
+      "prediction_flip_rate": 0.0029842430080414015
+    },
+    "Init_Win_bytes_forward_minus_10pct": {
+      "scenario": "Init_Win_bytes_forward_minus_10pct",
+      "records": 423558,
+      "accuracy": 0.9938473597476615,
+      "macro_f1": 0.8226098441258535,
+      "weighted_f1": 0.9939867954923605,
+      "prediction_flip_rate": 0.001865151880025876
+    },
+    "Init_Win_bytes_forward_plus_10pct": {
+      "scenario": "Init_Win_bytes_forward_plus_10pct",
+      "records": 423558,
+      "accuracy": 0.9914037746896529,
+      "macro_f1": 0.7848846852465122,
+      "weighted_f1": 0.9923341812136819,
+      "prediction_flip_rate": 0.007028553350426624
+    },
+    "Bwd_Packet_Length_Min_minus_5pct": {
+      "scenario": "Bwd_Packet_Length_Min_minus_5pct",
+      "records": 423558,
+      "accuracy": 0.994107064439817,
+      "macro_f1": 0.8460261504036538,
+      "weighted_f1": 0.9943348100976028,
+      "prediction_flip_rate": 0.0
+    },
+    "Bwd_Packet_Length_Min_plus_5pct": {
+      "scenario": "Bwd_Packet_Length_Min_plus_5pct",
+      "records": 423558,
+      "accuracy": 0.9900013693520132,
+      "macro_f1": 0.8484354562947881,
+      "weighted_f1": 0.9899697553314555,
+      "prediction_flip_rate": 0.004837590129332937
+    },
+    "Bwd_Packet_Length_Min_minus_10pct": {
+      "scenario": "Bwd_Packet_Length_Min_minus_10pct",
+      "records": 423558,
+      "accuracy": 0.994107064439817,
+      "macro_f1": 0.8460261504036538,
+      "weighted_f1": 0.9943348100976028,
+      "prediction_flip_rate": 0.0
+    },
+    "Bwd_Packet_Length_Min_plus_10pct": {
+      "scenario": "Bwd_Packet_Length_Min_plus_10pct",
+      "records": 423558,
+      "accuracy": 0.9900013693520132,
+      "macro_f1": 0.8484354562947881,
+      "weighted_f1": 0.9899697553314555,
+      "prediction_flip_rate": 0.004837590129332937
+    },
+    "Fwd_IAT_Min_minus_5pct": {
+      "scenario": "Fwd_IAT_Min_minus_5pct",
+      "records": 423558,
+      "accuracy": 0.994088176825842,
+      "macro_f1": 0.8484625172610779,
+      "weighted_f1": 0.994309608504172,
+      "prediction_flip_rate": 0.00023845612643368794
+    },
+    "Fwd_IAT_Min_plus_5pct": {
+      "scenario": "Fwd_IAT_Min_plus_5pct",
+      "records": 423558,
+      "accuracy": 0.9941117863433108,
+      "macro_f1": 0.848815244883108,
+      "weighted_f1": 0.9943442664599911,
+      "prediction_flip_rate": 0.0001747104292682466
+    },
+    "Fwd_IAT_Min_minus_10pct": {
+      "scenario": "Fwd_IAT_Min_minus_10pct",
+      "records": 423558,
+      "accuracy": 0.9940692892118671,
+      "macro_f1": 0.8423557133886569,
+      "weighted_f1": 0.9942813067302495,
+      "prediction_flip_rate": 0.0002833142096241837
+    },
+    "Fwd_IAT_Min_plus_10pct": {
+      "scenario": "Fwd_IAT_Min_plus_10pct",
+      "records": 423558,
+      "accuracy": 0.99414247871602,
+      "macro_f1": 0.8415358692187849,
+      "weighted_f1": 0.9943552699866053,
+      "prediction_flip_rate": 0.00033525514805528403
+    },
+    "destination_port_set_80": {
+      "scenario": "destination_port_set_80",
+      "records": 423558,
+      "accuracy": 0.9418473975228894,
+      "macro_f1": 0.4454948607380907,
+      "weighted_f1": 0.9554692104754927,
+      "prediction_flip_rate": 0.0590639298514017
+    },
+    "destination_port_set_443": {
+      "scenario": "destination_port_set_443",
+      "records": 423558,
+      "accuracy": 0.8437545743440096,
+      "macro_f1": 0.3036221015618397,
+      "weighted_f1": 0.7886359861541198,
+      "prediction_flip_rate": 0.15685455120668243
+    },
+    "destination_port_set_8080": {
+      "scenario": "destination_port_set_8080",
+      "records": 423558,
+      "accuracy": 0.7940423743619528,
+      "macro_f1": 0.4764874495586868,
+      "weighted_f1": 0.8408477482682901,
+      "prediction_flip_rate": 0.20507699063646537
+    }
+  }
+}

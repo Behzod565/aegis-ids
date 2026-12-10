@@ -1,0 +1,19 @@
+{
+  "experiment": "Phase 8.2 Feature Association",
+  "evaluation_split": "validation",
+  "training_performed": false,
+  "test_split_accessed": false,
+  "records": 423558,
+  "feature_count": 77,
+  "class_count": 15,
+  "random_state": 42,
+  "numeric_feature_bins": 10,
+  "permutation_sample_size": 100000,
+  "permutations": 199,
+  "chunk_size": 10000,
+  "python_version": "3.14.10",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.3.3",
+  "scikit_learn_version": "1.9.0",
+  "elapsed_seconds": 225.3693504333496
+}

@@ -1,0 +1,26 @@
+{
+  "phase": 7,
+  "experiment": "Frozen-model validation robustness",
+  "model_path": "models/phase3_hist_gradient/model.joblib",
+  "training_performed": false,
+  "training_split_accessed": false,
+  "evaluation_split": "validation",
+  "test_split_accessed": false,
+  "feature_count": 77,
+  "class_count": 15,
+  "random_state": 42,
+  "chunk_size": 10000,
+  "missingness_rates": [
+    0.01,
+    0.05,
+    0.1,
+    0.25
+  ],
+  "missing_value_handling": "Existing training-fitted mean imputation and scaling",
+  "baseline_reproduction_matches_phase3": true,
+  "elapsed_seconds": 1175.9257671833038,
+  "python_version": "3.14.10",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.3.3",
+  "scikit_learn_version": "1.9.0"
+}

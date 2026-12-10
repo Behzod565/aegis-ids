@@ -43,3 +43,9 @@ Thumbs.db
 *.sqlite3
 *.db
 *.bak
+
+# TypeScript build artifacts
+*.tsbuildinfo
+
+# Local research caches
+.cache/

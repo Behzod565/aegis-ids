@@ -1,0 +1,2166 @@
+{
+  "phase": "12",
+  "experiment": "uncalibrated_probability_baseline",
+  "model": "HistGradientBoostingClassifier",
+  "model_path": "models/phase3_hist_gradient/model.joblib",
+  "evaluation_split": "validation",
+  "records": 423558,
+  "feature_count": 77,
+  "class_count": 15,
+  "class_order": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "Heartbleed",
+    "Infiltration",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack - Brute Force",
+    "Web Attack - Sql Injection",
+    "Web Attack - XSS"
+  ],
+  "accuracy": 0.994107064439817,
+  "mean_top_label_confidence": 0.9913381338119507,
+  "top_label_ece": 0.004273245086525159,
+  "multiclass_brier_score": 0.010228951461613178,
+  "multiclass_log_loss": 0.021784983575344086,
+  "mean_classwise_ovr_ece": 0.0011452385558876174,
+  "mean_classwise_ovr_brier": 0.0006819301413467353,
+  "top_label_reliability_bins": [
+    {
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 1,
+      "mean_confidence": 0.19881920516490936,
+      "accuracy": 0.0,
+      "absolute_gap": 0.19881920516490936
+    },
+    {
+      "bin": 4,
+      "lower_bound": 0.26666666666666666,
+      "upper_bound": 0.3333333333333333,
+      "count": 2,
+      "mean_confidence": 0.29692956805229187,
+      "accuracy": 0.0,
+      "absolute_gap": 0.29692956805229187
+    },
+    {
+      "bin": 5,
+      "lower_bound": 0.3333333333333333,
+      "upper_bound": 0.4,
+      "count": 11,
+      "mean_confidence": 0.3744477927684784,
+      "accuracy": 0.09090909090909091,
+      "absolute_gap": 0.28353870185938745
+    },
+    {
+      "bin": 6,
+      "lower_bound": 0.4,
+      "upper_bound": 0.4666666666666667,
+      "count": 196,
+      "mean_confidence": 0.41161876916885376,
+      "accuracy": 0.0663265306122449,
+      "absolute_gap": 0.34529223855660884
+    },
+    {
+      "bin": 7,
+      "lower_bound": 0.4666666666666667,
+      "upper_bound": 0.5333333333333333,
+      "count": 278,
+      "mean_confidence": 0.5107865333557129,
+      "accuracy": 0.5683453237410072,
+      "absolute_gap": 0.05755879038529432
+    },
+    {
+      "bin": 8,
+      "lower_bound": 0.5333333333333333,
+      "upper_bound": 0.6,
+      "count": 493,
+      "mean_confidence": 0.5727502107620239,
+      "accuracy": 0.6531440162271805,
+      "absolute_gap": 0.08039380546515662
+    },
+    {
+      "bin": 9,
+      "lower_bound": 0.6,
+      "upper_bound": 0.6666666666666666,
+      "count": 865,
+      "mean_confidence": 0.6386690735816956,
+      "accuracy": 0.5895953757225434,
+      "absolute_gap": 0.049073697859152166
+    },
+    {
+      "bin": 10,
+      "lower_bound": 0.6666666666666666,
+      "upper_bound": 0.7333333333333333,
+      "count": 1411,
+      "mean_confidence": 0.7021246552467346,
+      "accuracy": 0.8674698795180723,
+      "absolute_gap": 0.1653452242713377
+    },
+    {
+      "bin": 11,
+      "lower_bound": 0.7333333333333333,
+      "upper_bound": 0.8,
+      "count": 3365,
+      "mean_confidence": 0.7766469717025757,
+      "accuracy": 0.8956909361069837,
+      "absolute_gap": 0.11904396440440801
+    },
+    {
+      "bin": 12,
+      "lower_bound": 0.8,
+      "upper_bound": 0.8666666666666667,
+      "count": 6303,
+      "mean_confidence": 0.8326402902603149,
+      "accuracy": 0.9598603839441536,
+      "absolute_gap": 0.1272200936838387
+    },
+    {
+      "bin": 13,
+      "lower_bound": 0.8666666666666667,
+      "upper_bound": 0.9333333333333333,
+      "count": 2396,
+      "mean_confidence": 0.8970370292663574,
+      "accuracy": 0.8539232053422371,
+      "absolute_gap": 0.04311382392412033
+    },
+    {
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 408237,
+      "mean_confidence": 0.9989913702011108,
+      "accuracy": 0.9987433770089433,
+      "absolute_gap": 0.00024799319216750604
+    }
+  ],
+  "per_class_calibration": {
+    "BENIGN": {
+      "support": 340854,
+      "mean_predicted_probability": 0.8064025640487671,
+      "observed_prevalence": 0.8047398328781128,
+      "one_vs_rest_ece": 0.00587988188536958,
+      "one_vs_rest_brier": 0.004908386617898941
+    },
+    "Bot": {
+      "support": 295,
+      "mean_predicted_probability": 0.0020553527865558863,
+      "observed_prevalence": 0.0006964807398617268,
+      "one_vs_rest_ece": 0.0013588720533399526,
+      "one_vs_rest_brier": 0.0008312370046041906
+    },
+    "DDoS": {
+      "support": 19203,
+      "mean_predicted_probability": 0.045610737055540085,
+      "observed_prevalence": 0.04533735662698746,
+      "one_vs_rest_ece": 0.000273385778412176,
+      "one_vs_rest_brier": 9.642222721595317e-05
+    },
+    "DoS GoldenEye": {
+      "support": 1544,
+      "mean_predicted_probability": 0.004002129193395376,
+      "observed_prevalence": 0.003645309479907155,
+      "one_vs_rest_ece": 0.0003568196296068354,
+      "one_vs_rest_brier": 0.00012031778896925971
+    },
+    "DoS Hulk": {
+      "support": 33878,
+      "mean_predicted_probability": 0.08095821738243103,
+      "observed_prevalence": 0.07998432219028473,
+      "one_vs_rest_ece": 0.0010242119349811048,
+      "one_vs_rest_brier": 0.0008799877250567079
+    },
+    "DoS Slowhttptest": {
+      "support": 825,
+      "mean_predicted_probability": 0.0024037500843405724,
+      "observed_prevalence": 0.0019477851456031203,
+      "one_vs_rest_ece": 0.0004559649082554373,
+      "one_vs_rest_brier": 0.0002250394900329411
+    },
+    "DoS slowloris": {
+      "support": 870,
+      "mean_predicted_probability": 0.00231636012904346,
+      "observed_prevalence": 0.0020540279801934958,
+      "one_vs_rest_ece": 0.00026305830517291004,
+      "one_vs_rest_brier": 4.437596726347692e-05
+    },
+    "FTP-Patator": {
+      "support": 1190,
+      "mean_predicted_probability": 0.0030380557291209698,
+      "observed_prevalence": 0.0028095326852053404,
+      "one_vs_rest_ece": 0.00022925139311600538,
+      "one_vs_rest_brier": 7.062213990138844e-05
+    },
+    "Heartbleed": {
+      "support": 1,
+      "mean_predicted_probability": 1.0617245607136283e-05,
+      "observed_prevalence": 2.3609518393641338e-06,
+      "one_vs_rest_ece": 8.326590717834948e-06,
+      "one_vs_rest_brier": 8.520283927282435e-07
+    },
+    "Infiltration": {
+      "support": 6,
+      "mean_predicted_probability": 4.9380632844986394e-05,
+      "observed_prevalence": 1.4165710126690101e-05,
+      "one_vs_rest_ece": 3.575724882407362e-05,
+      "one_vs_rest_brier": 3.443375589995412e-06
+    },
+    "PortScan": {
+      "support": 23683,
+      "mean_predicted_probability": 0.04949941858649254,
+      "observed_prevalence": 0.05591442063450813,
+      "one_vs_rest_ece": 0.006414998705568871,
+      "one_vs_rest_brier": 0.0025140547659248114
+    },
+    "SSH-Patator": {
+      "support": 882,
+      "mean_predicted_probability": 0.0023521827533841133,
+      "observed_prevalence": 0.0020823595114052296,
+      "one_vs_rest_ece": 0.0002698234164167371,
+      "one_vs_rest_brier": 0.00013077886251267046
+    },
+    "Web Attack - Brute Force": {
+      "support": 226,
+      "mean_predicted_probability": 0.0007383353658951819,
+      "observed_prevalence": 0.0005335750756785274,
+      "one_vs_rest_ece": 0.00028380890726307817,
+      "one_vs_rest_brier": 0.00019834206614177674
+    },
+    "Web Attack - Sql Injection": {
+      "support": 3,
+      "mean_predicted_probability": 3.0071982109802775e-05,
+      "observed_prevalence": 7.0828550633450504e-06,
+      "one_vs_rest_ece": 2.298912542138104e-05,
+      "one_vs_rest_brier": 4.868679297942435e-06
+    },
+    "Web Attack - XSS": {
+      "support": 98,
+      "mean_predicted_probability": 0.000532801728695631,
+      "observed_prevalence": 0.0002313732693437487,
+      "one_vs_rest_ece": 0.0003014284558482842,
+      "one_vs_rest_brier": 0.0002002233813982457
+    }
+  },
+  "classwise_reliability_bins": [
+    {
+      "class": "BENIGN",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 71745,
+      "mean_confidence": 0.00045528344344347715,
+      "accuracy": 0.007024879567325115,
+      "absolute_gap": 0.006569596123881638
+    },
+    {
+      "class": "BENIGN",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 1676,
+      "mean_confidence": 0.11830907315015793,
+      "accuracy": 0.129474937915802,
+      "absolute_gap": 0.011165864765644073
+    },
+    {
+      "class": "BENIGN",
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 6212,
+      "mean_confidence": 0.16605977714061737,
+      "accuracy": 0.026561493054032326,
+      "absolute_gap": 0.13949828408658504
+    },
+    {
+      "class": "BENIGN",
+      "bin": 3,
+      "lower_bound": 0.2,
+      "upper_bound": 0.26666666666666666,
+      "count": 1777,
+      "mean_confidence": 0.22592227160930634,
+      "accuracy": 0.048958919942379,
+      "absolute_gap": 0.17696335166692734
+    },
+    {
+      "class": "BENIGN",
+      "bin": 4,
+      "lower_bound": 0.26666666666666666,
+      "upper_bound": 0.3333333333333333,
+      "count": 1152,
+      "mean_confidence": 0.29814228415489197,
+      "accuracy": 0.2126736044883728,
+      "absolute_gap": 0.08546867966651917
+    },
+    {
+      "class": "BENIGN",
+      "bin": 5,
+      "lower_bound": 0.3333333333333333,
+      "upper_bound": 0.4,
+      "count": 321,
+      "mean_confidence": 0.36604607105255127,
+      "accuracy": 0.15887850522994995,
+      "absolute_gap": 0.20716756582260132
+    },
+    {
+      "class": "BENIGN",
+      "bin": 6,
+      "lower_bound": 0.4,
+      "upper_bound": 0.4666666666666667,
+      "count": 176,
+      "mean_confidence": 0.42978426814079285,
+      "accuracy": 0.4545454680919647,
+      "absolute_gap": 0.024761199951171875
+    },
+    {
+      "class": "BENIGN",
+      "bin": 7,
+      "lower_bound": 0.4666666666666667,
+      "upper_bound": 0.5333333333333333,
+      "count": 198,
+      "mean_confidence": 0.49948325753211975,
+      "accuracy": 0.560606062412262,
+      "absolute_gap": 0.06112280488014221
+    },
+    {
+      "class": "BENIGN",
+      "bin": 8,
+      "lower_bound": 0.5333333333333333,
+      "upper_bound": 0.6,
+      "count": 247,
+      "mean_confidence": 0.5773754715919495,
+      "accuracy": 0.7206477522850037,
+      "absolute_gap": 0.1432722806930542
+    },
+    {
+      "class": "BENIGN",
+      "bin": 9,
+      "lower_bound": 0.6,
+      "upper_bound": 0.6666666666666666,
+      "count": 417,
+      "mean_confidence": 0.642728865146637,
+      "accuracy": 0.3525179922580719,
+      "absolute_gap": 0.29021087288856506
+    },
+    {
+      "class": "BENIGN",
+      "bin": 10,
+      "lower_bound": 0.6666666666666666,
+      "upper_bound": 0.7333333333333333,
+      "count": 265,
+      "mean_confidence": 0.6984559893608093,
+      "accuracy": 0.7433962225914001,
+      "absolute_gap": 0.04494023323059082
+    },
+    {
+      "class": "BENIGN",
+      "bin": 11,
+      "lower_bound": 0.7333333333333333,
+      "upper_bound": 0.8,
+      "count": 492,
+      "mean_confidence": 0.7594768404960632,
+      "accuracy": 0.5101625919342041,
+      "absolute_gap": 0.24931424856185913
+    },
+    {
+      "class": "BENIGN",
+      "bin": 12,
+      "lower_bound": 0.8,
+      "upper_bound": 0.8666666666666667,
+      "count": 515,
+      "mean_confidence": 0.836308479309082,
+      "accuracy": 0.8543689250946045,
+      "absolute_gap": 0.01806044578552246
+    },
+    {
+      "class": "BENIGN",
+      "bin": 13,
+      "lower_bound": 0.8666666666666667,
+      "upper_bound": 0.9333333333333333,
+      "count": 1472,
+      "mean_confidence": 0.905362069606781,
+      "accuracy": 0.90013587474823,
+      "absolute_gap": 0.005226194858551025
+    },
+    {
+      "class": "BENIGN",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 336893,
+      "mean_confidence": 0.9989106059074402,
+      "accuracy": 0.999890148639679,
+      "absolute_gap": 0.0009795427322387695
+    },
+    {
+      "class": "Bot",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 422065,
+      "mean_confidence": 0.00020282734476495534,
+      "accuracy": 0.0,
+      "absolute_gap": 0.00020282734476495534
+    },
+    {
+      "class": "Bot",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 378,
+      "mean_confidence": 0.09508785605430603,
+      "accuracy": 0.0026455025654286146,
+      "absolute_gap": 0.09244235348887742
+    },
+    {
+      "class": "Bot",
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 181,
+      "mean_confidence": 0.16080579161643982,
+      "accuracy": 0.005524862091988325,
+      "absolute_gap": 0.1552809295244515
+    },
+    {
+      "class": "Bot",
+      "bin": 3,
+      "lower_bound": 0.2,
+      "upper_bound": 0.26666666666666666,
+      "count": 67,
+      "mean_confidence": 0.23413333296775818,
+      "accuracy": 0.0,
+      "absolute_gap": 0.23413333296775818
+    },
+    {
+      "class": "Bot",
+      "bin": 4,
+      "lower_bound": 0.26666666666666666,
+      "upper_bound": 0.3333333333333333,
+      "count": 54,
+      "mean_confidence": 0.2979162037372589,
+      "accuracy": 0.0,
+      "absolute_gap": 0.2979162037372589
+    },
+    {
+      "class": "Bot",
+      "bin": 5,
+      "lower_bound": 0.3333333333333333,
+      "upper_bound": 0.4,
+      "count": 62,
+      "mean_confidence": 0.36532655358314514,
+      "accuracy": 0.0,
+      "absolute_gap": 0.36532655358314514
+    },
+    {
+      "class": "Bot",
+      "bin": 6,
+      "lower_bound": 0.4,
+      "upper_bound": 0.4666666666666667,
+      "count": 35,
+      "mean_confidence": 0.425154447555542,
+      "accuracy": 0.0,
+      "absolute_gap": 0.425154447555542
+    },
+    {
+      "class": "Bot",
+      "bin": 7,
+      "lower_bound": 0.4666666666666667,
+      "upper_bound": 0.5333333333333333,
+      "count": 43,
+      "mean_confidence": 0.49620556831359863,
+      "accuracy": 0.0,
+      "absolute_gap": 0.49620556831359863
+    },
+    {
+      "class": "Bot",
+      "bin": 8,
+      "lower_bound": 0.5333333333333333,
+      "upper_bound": 0.6,
+      "count": 28,
+      "mean_confidence": 0.5699407458305359,
+      "accuracy": 0.0,
+      "absolute_gap": 0.5699407458305359
+    },
+    {
+      "class": "Bot",
+      "bin": 9,
+      "lower_bound": 0.6,
+      "upper_bound": 0.6666666666666666,
+      "count": 17,
+      "mean_confidence": 0.6335650086402893,
+      "accuracy": 0.0,
+      "absolute_gap": 0.6335650086402893
+    },
+    {
+      "class": "Bot",
+      "bin": 10,
+      "lower_bound": 0.6666666666666666,
+      "upper_bound": 0.7333333333333333,
+      "count": 22,
+      "mean_confidence": 0.7118210196495056,
+      "accuracy": 0.0,
+      "absolute_gap": 0.7118210196495056
+    },
+    {
+      "class": "Bot",
+      "bin": 11,
+      "lower_bound": 0.7333333333333333,
+      "upper_bound": 0.8,
+      "count": 37,
+      "mean_confidence": 0.7713103294372559,
+      "accuracy": 0.027027027681469917,
+      "absolute_gap": 0.7442833017557859
+    },
+    {
+      "class": "Bot",
+      "bin": 12,
+      "lower_bound": 0.8,
+      "upper_bound": 0.8666666666666667,
+      "count": 32,
+      "mean_confidence": 0.8308725357055664,
+      "accuracy": 0.0,
+      "absolute_gap": 0.8308725357055664
+    },
+    {
+      "class": "Bot",
+      "bin": 13,
+      "lower_bound": 0.8666666666666667,
+      "upper_bound": 0.9333333333333333,
+      "count": 26,
+      "mean_confidence": 0.8962104320526123,
+      "accuracy": 0.03846153989434242,
+      "absolute_gap": 0.8577488921582699
+    },
+    {
+      "class": "Bot",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 511,
+      "mean_confidence": 0.9950038194656372,
+      "accuracy": 0.5694715976715088,
+      "absolute_gap": 0.4255322217941284
+    },
+    {
+      "class": "DDoS",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 404160,
+      "mean_confidence": 0.00014192324306350201,
+      "accuracy": 0.0,
+      "absolute_gap": 0.00014192324306350201
+    },
+    {
+      "class": "DDoS",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 66,
+      "mean_confidence": 0.08864042907953262,
+      "accuracy": 0.0,
+      "absolute_gap": 0.08864042907953262
+    },
+    {
+      "class": "DDoS",
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 40,
+      "mean_confidence": 0.17231763899326324,
+      "accuracy": 0.0,
+      "absolute_gap": 0.17231763899326324
+    },
+    {
+      "class": "DDoS",
+      "bin": 3,
+      "lower_bound": 0.2,
+      "upper_bound": 0.26666666666666666,
+      "count": 17,
+      "mean_confidence": 0.2214118093252182,
+      "accuracy": 0.0,
+      "absolute_gap": 0.2214118093252182
+    },
+    {
+      "class": "DDoS",
+      "bin": 4,
+      "lower_bound": 0.26666666666666666,
+      "upper_bound": 0.3333333333333333,
+      "count": 8,
+      "mean_confidence": 0.3040792942047119,
+      "accuracy": 0.125,
+      "absolute_gap": 0.17907929420471191
+    },
+    {
+      "class": "DDoS",
+      "bin": 5,
+      "lower_bound": 0.3333333333333333,
+      "upper_bound": 0.4,
+      "count": 11,
+      "mean_confidence": 0.3672126531600952,
+      "accuracy": 0.1818181872367859,
+      "absolute_gap": 0.18539446592330933
+    },
+    {
+      "class": "DDoS",
+      "bin": 6,
+      "lower_bound": 0.4,
+      "upper_bound": 0.4666666666666667,
+      "count": 9,
+      "mean_confidence": 0.42353156208992004,
+      "accuracy": 0.0,
+      "absolute_gap": 0.42353156208992004
+    },
+    {
+      "class": "DDoS",
+      "bin": 7,
+      "lower_bound": 0.4666666666666667,
+      "upper_bound": 0.5333333333333333,
+      "count": 4,
+      "mean_confidence": 0.5003587007522583,
+      "accuracy": 0.0,
+      "absolute_gap": 0.5003587007522583
+    },
+    {
+      "class": "DDoS",
+      "bin": 8,
+      "lower_bound": 0.5333333333333333,
+      "upper_bound": 0.6,
+      "count": 4,
+      "mean_confidence": 0.5823037028312683,
+      "accuracy": 0.25,
+      "absolute_gap": 0.3323037028312683
+    },
+    {
+      "class": "DDoS",
+      "bin": 9,
+      "lower_bound": 0.6,
+      "upper_bound": 0.6666666666666666,
+      "count": 6,
+      "mean_confidence": 0.6219877600669861,
+      "accuracy": 0.1666666716337204,
+      "absolute_gap": 0.4553210884332657
+    },
+    {
+      "class": "DDoS",
+      "bin": 10,
+      "lower_bound": 0.6666666666666666,
+      "upper_bound": 0.7333333333333333,
+      "count": 6,
+      "mean_confidence": 0.7060132622718811,
+      "accuracy": 0.3333333432674408,
+      "absolute_gap": 0.3726799190044403
+    },
+    {
+      "class": "DDoS",
+      "bin": 11,
+      "lower_bound": 0.7333333333333333,
+      "upper_bound": 0.8,
+      "count": 3,
+      "mean_confidence": 0.7718332409858704,
+      "accuracy": 0.3333333432674408,
+      "absolute_gap": 0.43849989771842957
+    },
+    {
+      "class": "DDoS",
+      "bin": 12,
+      "lower_bound": 0.8,
+      "upper_bound": 0.8666666666666667,
+      "count": 7,
+      "mean_confidence": 0.8368123173713684,
+      "accuracy": 0.0,
+      "absolute_gap": 0.8368123173713684
+    },
+    {
+      "class": "DDoS",
+      "bin": 13,
+      "lower_bound": 0.8666666666666667,
+      "upper_bound": 0.9333333333333333,
+      "count": 8,
+      "mean_confidence": 0.9170320630073547,
+      "accuracy": 0.375,
+      "absolute_gap": 0.5420320630073547
+    },
+    {
+      "class": "DDoS",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 19209,
+      "mean_confidence": 0.9998873472213745,
+      "accuracy": 0.999114990234375,
+      "absolute_gap": 0.0007723569869995117
+    },
+    {
+      "class": "DoS GoldenEye",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 421709,
+      "mean_confidence": 0.00014407803246285766,
+      "accuracy": 0.0,
+      "absolute_gap": 0.00014407803246285766
+    },
+    {
+      "class": "DoS GoldenEye",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 84,
+      "mean_confidence": 0.09625717252492905,
+      "accuracy": 0.0,
+      "absolute_gap": 0.09625717252492905
+    },
+    {
+      "class": "DoS GoldenEye",
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 99,
+      "mean_confidence": 0.16568458080291748,
+      "accuracy": 0.0,
+      "absolute_gap": 0.16568458080291748
+    },
+    {
+      "class": "DoS GoldenEye",
+      "bin": 3,
+      "lower_bound": 0.2,
+      "upper_bound": 0.26666666666666666,
+      "count": 21,
+      "mean_confidence": 0.23381251096725464,
+      "accuracy": 0.0,
+      "absolute_gap": 0.23381251096725464
+    },
+    {
+      "class": "DoS GoldenEye",
+      "bin": 4,
+      "lower_bound": 0.26666666666666666,
+      "upper_bound": 0.3333333333333333,
+      "count": 23,
+      "mean_confidence": 0.29277631640434265,
+      "accuracy": 0.043478261679410934,
+      "absolute_gap": 0.24929805472493172
+    },
+    {
+      "class": "DoS GoldenEye",
+      "bin": 5,
+      "lower_bound": 0.3333333333333333,
+      "upper_bound": 0.4,
+      "count": 9,
+      "mean_confidence": 0.3832400143146515,
+      "accuracy": 0.0,
+      "absolute_gap": 0.3832400143146515
+    },
+    {
+      "class": "DoS GoldenEye",
+      "bin": 6,
+      "lower_bound": 0.4,
+      "upper_bound": 0.4666666666666667,
+      "count": 6,
+      "mean_confidence": 0.4322222173213959,
+      "accuracy": 0.0,
+      "absolute_gap": 0.4322222173213959
+    },
+    {
+      "class": "DoS GoldenEye",
+      "bin": 8,
+      "lower_bound": 0.5333333333333333,
+      "upper_bound": 0.6,
+      "count": 6,
+      "mean_confidence": 0.5740512013435364,
+      "accuracy": 0.0,
+      "absolute_gap": 0.5740512013435364
+    },
+    {
+      "class": "DoS GoldenEye",
+      "bin": 9,
+      "lower_bound": 0.6,
+      "upper_bound": 0.6666666666666666,
+      "count": 7,
+      "mean_confidence": 0.636257529258728,
+      "accuracy": 0.0,
+      "absolute_gap": 0.636257529258728
+    },
+    {
+      "class": "DoS GoldenEye",
+      "bin": 10,
+      "lower_bound": 0.6666666666666666,
+      "upper_bound": 0.7333333333333333,
+      "count": 18,
+      "mean_confidence": 0.698432207107544,
+      "accuracy": 0.1111111119389534,
+      "absolute_gap": 0.5873210951685905
+    },
+    {
+      "class": "DoS GoldenEye",
+      "bin": 11,
+      "lower_bound": 0.7333333333333333,
+      "upper_bound": 0.8,
+      "count": 6,
+      "mean_confidence": 0.7651143074035645,
+      "accuracy": 0.0,
+      "absolute_gap": 0.7651143074035645
+    },
+    {
+      "class": "DoS GoldenEye",
+      "bin": 12,
+      "lower_bound": 0.8,
+      "upper_bound": 0.8666666666666667,
+      "count": 9,
+      "mean_confidence": 0.8166847825050354,
+      "accuracy": 0.0,
+      "absolute_gap": 0.8166847825050354
+    },
+    {
+      "class": "DoS GoldenEye",
+      "bin": 13,
+      "lower_bound": 0.8666666666666667,
+      "upper_bound": 0.9333333333333333,
+      "count": 7,
+      "mean_confidence": 0.9000017046928406,
+      "accuracy": 0.0,
+      "absolute_gap": 0.9000017046928406
+    },
+    {
+      "class": "DoS GoldenEye",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 1554,
+      "mean_confidence": 0.9996713399887085,
+      "accuracy": 0.9916344881057739,
+      "absolute_gap": 0.00803685188293457
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 388941,
+      "mean_confidence": 0.0001785730419214815,
+      "accuracy": 1.0284335985488724e-05,
+      "absolute_gap": 0.00016828870593599277
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 188,
+      "mean_confidence": 0.09686949104070663,
+      "accuracy": 0.01595744676887989,
+      "absolute_gap": 0.08091204427182674
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 33,
+      "mean_confidence": 0.16414618492126465,
+      "accuracy": 0.27272728085517883,
+      "absolute_gap": 0.10858109593391418
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 3,
+      "lower_bound": 0.2,
+      "upper_bound": 0.26666666666666666,
+      "count": 23,
+      "mean_confidence": 0.22890132665634155,
+      "accuracy": 0.0,
+      "absolute_gap": 0.22890132665634155
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 4,
+      "lower_bound": 0.26666666666666666,
+      "upper_bound": 0.3333333333333333,
+      "count": 40,
+      "mean_confidence": 0.2981741428375244,
+      "accuracy": 0.4749999940395355,
+      "absolute_gap": 0.1768258512020111
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 5,
+      "lower_bound": 0.3333333333333333,
+      "upper_bound": 0.4,
+      "count": 31,
+      "mean_confidence": 0.3890591561794281,
+      "accuracy": 0.12903225421905518,
+      "absolute_gap": 0.2600269019603729
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 6,
+      "lower_bound": 0.4,
+      "upper_bound": 0.4666666666666667,
+      "count": 58,
+      "mean_confidence": 0.42999231815338135,
+      "accuracy": 0.1551724076271057,
+      "absolute_gap": 0.27481991052627563
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 7,
+      "lower_bound": 0.4666666666666667,
+      "upper_bound": 0.5333333333333333,
+      "count": 18,
+      "mean_confidence": 0.5032637119293213,
+      "accuracy": 0.4444444477558136,
+      "absolute_gap": 0.05881926417350769
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 8,
+      "lower_bound": 0.5333333333333333,
+      "upper_bound": 0.6,
+      "count": 26,
+      "mean_confidence": 0.5460748672485352,
+      "accuracy": 0.07692307978868484,
+      "absolute_gap": 0.4691517874598503
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 9,
+      "lower_bound": 0.6,
+      "upper_bound": 0.6666666666666666,
+      "count": 19,
+      "mean_confidence": 0.6239691972732544,
+      "accuracy": 0.2631579041481018,
+      "absolute_gap": 0.3608112931251526
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 10,
+      "lower_bound": 0.6666666666666666,
+      "upper_bound": 0.7333333333333333,
+      "count": 32,
+      "mean_confidence": 0.7062220573425293,
+      "accuracy": 0.125,
+      "absolute_gap": 0.5812220573425293
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 11,
+      "lower_bound": 0.7333333333333333,
+      "upper_bound": 0.8,
+      "count": 51,
+      "mean_confidence": 0.7684536576271057,
+      "accuracy": 0.6470588445663452,
+      "absolute_gap": 0.1213948130607605
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 12,
+      "lower_bound": 0.8,
+      "upper_bound": 0.8666666666666667,
+      "count": 57,
+      "mean_confidence": 0.827728807926178,
+      "accuracy": 0.2631579041481018,
+      "absolute_gap": 0.5645709037780762
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 13,
+      "lower_bound": 0.8666666666666667,
+      "upper_bound": 0.9333333333333333,
+      "count": 166,
+      "mean_confidence": 0.9099076986312866,
+      "accuracy": 0.39156627655029297,
+      "absolute_gap": 0.5183414220809937
+    },
+    {
+      "class": "DoS Hulk",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 33875,
+      "mean_confidence": 0.9992058277130127,
+      "accuracy": 0.9947748780250549,
+      "absolute_gap": 0.004430949687957764
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 422438,
+      "mean_confidence": 0.00016021711053326726,
+      "accuracy": 9.468844837101642e-06,
+      "absolute_gap": 0.00015074826569616562
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 76,
+      "mean_confidence": 0.09733230620622635,
+      "accuracy": 0.0,
+      "absolute_gap": 0.09733230620622635
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 35,
+      "mean_confidence": 0.15751628577709198,
+      "accuracy": 0.05714285746216774,
+      "absolute_gap": 0.10037342831492424
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 3,
+      "lower_bound": 0.2,
+      "upper_bound": 0.26666666666666666,
+      "count": 20,
+      "mean_confidence": 0.23317046463489532,
+      "accuracy": 0.0,
+      "absolute_gap": 0.23317046463489532
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 4,
+      "lower_bound": 0.26666666666666666,
+      "upper_bound": 0.3333333333333333,
+      "count": 6,
+      "mean_confidence": 0.2927651107311249,
+      "accuracy": 0.0,
+      "absolute_gap": 0.2927651107311249
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 5,
+      "lower_bound": 0.3333333333333333,
+      "upper_bound": 0.4,
+      "count": 33,
+      "mean_confidence": 0.39281415939331055,
+      "accuracy": 0.0,
+      "absolute_gap": 0.39281415939331055
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 6,
+      "lower_bound": 0.4,
+      "upper_bound": 0.4666666666666667,
+      "count": 14,
+      "mean_confidence": 0.41935959458351135,
+      "accuracy": 0.0,
+      "absolute_gap": 0.41935959458351135
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 7,
+      "lower_bound": 0.4666666666666667,
+      "upper_bound": 0.5333333333333333,
+      "count": 11,
+      "mean_confidence": 0.517073929309845,
+      "accuracy": 0.0,
+      "absolute_gap": 0.517073929309845
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 8,
+      "lower_bound": 0.5333333333333333,
+      "upper_bound": 0.6,
+      "count": 6,
+      "mean_confidence": 0.5575830936431885,
+      "accuracy": 0.1666666716337204,
+      "absolute_gap": 0.3909164220094681
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 9,
+      "lower_bound": 0.6,
+      "upper_bound": 0.6666666666666666,
+      "count": 6,
+      "mean_confidence": 0.6448729038238525,
+      "accuracy": 0.0,
+      "absolute_gap": 0.6448729038238525
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 10,
+      "lower_bound": 0.6666666666666666,
+      "upper_bound": 0.7333333333333333,
+      "count": 2,
+      "mean_confidence": 0.7106374502182007,
+      "accuracy": 0.0,
+      "absolute_gap": 0.7106374502182007
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 11,
+      "lower_bound": 0.7333333333333333,
+      "upper_bound": 0.8,
+      "count": 2,
+      "mean_confidence": 0.7710011005401611,
+      "accuracy": 0.0,
+      "absolute_gap": 0.7710011005401611
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 12,
+      "lower_bound": 0.8,
+      "upper_bound": 0.8666666666666667,
+      "count": 47,
+      "mean_confidence": 0.8329489827156067,
+      "accuracy": 0.021276595070958138,
+      "absolute_gap": 0.8116723876446486
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 13,
+      "lower_bound": 0.8666666666666667,
+      "upper_bound": 0.9333333333333333,
+      "count": 40,
+      "mean_confidence": 0.8945121765136719,
+      "accuracy": 0.05000000074505806,
+      "absolute_gap": 0.8445121757686138
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 822,
+      "mean_confidence": 0.9993754625320435,
+      "accuracy": 0.9914841651916504,
+      "absolute_gap": 0.007891297340393066
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 422513,
+      "mean_confidence": 0.00018372558406554163,
+      "accuracy": 7.10037329554325e-06,
+      "absolute_gap": 0.00017662521076999838
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 65,
+      "mean_confidence": 0.09491754323244095,
+      "accuracy": 0.0,
+      "absolute_gap": 0.09491754323244095
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 36,
+      "mean_confidence": 0.15998999774456024,
+      "accuracy": 0.0,
+      "absolute_gap": 0.15998999774456024
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 3,
+      "lower_bound": 0.2,
+      "upper_bound": 0.26666666666666666,
+      "count": 44,
+      "mean_confidence": 0.23490437865257263,
+      "accuracy": 0.022727273404598236,
+      "absolute_gap": 0.2121771052479744
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 4,
+      "lower_bound": 0.26666666666666666,
+      "upper_bound": 0.3333333333333333,
+      "count": 6,
+      "mean_confidence": 0.2910219728946686,
+      "accuracy": 0.0,
+      "absolute_gap": 0.2910219728946686
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 5,
+      "lower_bound": 0.3333333333333333,
+      "upper_bound": 0.4,
+      "count": 6,
+      "mean_confidence": 0.35312560200691223,
+      "accuracy": 0.0,
+      "absolute_gap": 0.35312560200691223
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 6,
+      "lower_bound": 0.4,
+      "upper_bound": 0.4666666666666667,
+      "count": 1,
+      "mean_confidence": 0.4388073980808258,
+      "accuracy": 0.0,
+      "absolute_gap": 0.4388073980808258
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 7,
+      "lower_bound": 0.4666666666666667,
+      "upper_bound": 0.5333333333333333,
+      "count": 9,
+      "mean_confidence": 0.5001314878463745,
+      "accuracy": 0.0,
+      "absolute_gap": 0.5001314878463745
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 8,
+      "lower_bound": 0.5333333333333333,
+      "upper_bound": 0.6,
+      "count": 6,
+      "mean_confidence": 0.5686326026916504,
+      "accuracy": 0.3333333432674408,
+      "absolute_gap": 0.2352992594242096
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 9,
+      "lower_bound": 0.6,
+      "upper_bound": 0.6666666666666666,
+      "count": 2,
+      "mean_confidence": 0.653313398361206,
+      "accuracy": 0.0,
+      "absolute_gap": 0.653313398361206
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 10,
+      "lower_bound": 0.6666666666666666,
+      "upper_bound": 0.7333333333333333,
+      "count": 2,
+      "mean_confidence": 0.6853024363517761,
+      "accuracy": 0.0,
+      "absolute_gap": 0.6853024363517761
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 11,
+      "lower_bound": 0.7333333333333333,
+      "upper_bound": 0.8,
+      "count": 1,
+      "mean_confidence": 0.773269772529602,
+      "accuracy": 0.0,
+      "absolute_gap": 0.773269772529602
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 12,
+      "lower_bound": 0.8,
+      "upper_bound": 0.8666666666666667,
+      "count": 1,
+      "mean_confidence": 0.8462450504302979,
+      "accuracy": 1.0,
+      "absolute_gap": 0.15375494956970215
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 13,
+      "lower_bound": 0.8666666666666667,
+      "upper_bound": 0.9333333333333333,
+      "count": 4,
+      "mean_confidence": 0.9252678155899048,
+      "accuracy": 0.75,
+      "absolute_gap": 0.17526781558990479
+    },
+    {
+      "class": "DoS slowloris",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 862,
+      "mean_confidence": 0.9988479614257812,
+      "accuracy": 0.9976798295974731,
+      "absolute_gap": 0.0011681318283081055
+    },
+    {
+      "class": "FTP-Patator",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 422175,
+      "mean_confidence": 5.430370583781041e-05,
+      "accuracy": 0.0,
+      "absolute_gap": 5.430370583781041e-05
+    },
+    {
+      "class": "FTP-Patator",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 8,
+      "mean_confidence": 0.08460737764835358,
+      "accuracy": 0.0,
+      "absolute_gap": 0.08460737764835358
+    },
+    {
+      "class": "FTP-Patator",
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 9,
+      "mean_confidence": 0.17284394800662994,
+      "accuracy": 0.0,
+      "absolute_gap": 0.17284394800662994
+    },
+    {
+      "class": "FTP-Patator",
+      "bin": 3,
+      "lower_bound": 0.2,
+      "upper_bound": 0.26666666666666666,
+      "count": 2,
+      "mean_confidence": 0.2650923728942871,
+      "accuracy": 0.0,
+      "absolute_gap": 0.2650923728942871
+    },
+    {
+      "class": "FTP-Patator",
+      "bin": 4,
+      "lower_bound": 0.26666666666666666,
+      "upper_bound": 0.3333333333333333,
+      "count": 1,
+      "mean_confidence": 0.3312636911869049,
+      "accuracy": 0.0,
+      "absolute_gap": 0.3312636911869049
+    },
+    {
+      "class": "FTP-Patator",
+      "bin": 6,
+      "lower_bound": 0.4,
+      "upper_bound": 0.4666666666666667,
+      "count": 169,
+      "mean_confidence": 0.40780332684516907,
+      "accuracy": 0.0,
+      "absolute_gap": 0.40780332684516907
+    },
+    {
+      "class": "FTP-Patator",
+      "bin": 7,
+      "lower_bound": 0.4666666666666667,
+      "upper_bound": 0.5333333333333333,
+      "count": 3,
+      "mean_confidence": 0.4877738654613495,
+      "accuracy": 0.0,
+      "absolute_gap": 0.4877738654613495
+    },
+    {
+      "class": "FTP-Patator",
+      "bin": 8,
+      "lower_bound": 0.5333333333333333,
+      "upper_bound": 0.6,
+      "count": 1,
+      "mean_confidence": 0.5454069375991821,
+      "accuracy": 0.0,
+      "absolute_gap": 0.5454069375991821
+    },
+    {
+      "class": "FTP-Patator",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 1190,
+      "mean_confidence": 0.9998704195022583,
+      "accuracy": 1.0,
+      "absolute_gap": 0.00012958049774169922
+    },
+    {
+      "class": "Heartbleed",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 423553,
+      "mean_confidence": 5.929930466663791e-06,
+      "accuracy": 0.0,
+      "absolute_gap": 5.929930466663791e-06
+    },
+    {
+      "class": "Heartbleed",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 1,
+      "mean_confidence": 0.0841766893863678,
+      "accuracy": 0.0,
+      "absolute_gap": 0.0841766893863678
+    },
+    {
+      "class": "Heartbleed",
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 1,
+      "mean_confidence": 0.19327563047409058,
+      "accuracy": 0.0,
+      "absolute_gap": 0.19327563047409058
+    },
+    {
+      "class": "Heartbleed",
+      "bin": 3,
+      "lower_bound": 0.2,
+      "upper_bound": 0.26666666666666666,
+      "count": 1,
+      "mean_confidence": 0.20195543766021729,
+      "accuracy": 0.0,
+      "absolute_gap": 0.20195543766021729
+    },
+    {
+      "class": "Heartbleed",
+      "bin": 7,
+      "lower_bound": 0.4666666666666667,
+      "upper_bound": 0.5333333333333333,
+      "count": 1,
+      "mean_confidence": 0.5208590030670166,
+      "accuracy": 0.0,
+      "absolute_gap": 0.5208590030670166
+    },
+    {
+      "class": "Heartbleed",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 1,
+      "mean_confidence": 0.9851124882698059,
+      "accuracy": 1.0,
+      "absolute_gap": 0.014887511730194092
+    },
+    {
+      "class": "Infiltration",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 423526,
+      "mean_confidence": 2.9490516681107692e-05,
+      "accuracy": 0.0,
+      "absolute_gap": 2.9490516681107692e-05
+    },
+    {
+      "class": "Infiltration",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 16,
+      "mean_confidence": 0.08817742019891739,
+      "accuracy": 0.0,
+      "absolute_gap": 0.08817742019891739
+    },
+    {
+      "class": "Infiltration",
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 9,
+      "mean_confidence": 0.15873807668685913,
+      "accuracy": 0.1111111119389534,
+      "absolute_gap": 0.04762696474790573
+    },
+    {
+      "class": "Infiltration",
+      "bin": 3,
+      "lower_bound": 0.2,
+      "upper_bound": 0.26666666666666666,
+      "count": 1,
+      "mean_confidence": 0.2246406525373459,
+      "accuracy": 0.0,
+      "absolute_gap": 0.2246406525373459
+    },
+    {
+      "class": "Infiltration",
+      "bin": 7,
+      "lower_bound": 0.4666666666666667,
+      "upper_bound": 0.5333333333333333,
+      "count": 1,
+      "mean_confidence": 0.4762936234474182,
+      "accuracy": 0.0,
+      "absolute_gap": 0.4762936234474182
+    },
+    {
+      "class": "Infiltration",
+      "bin": 13,
+      "lower_bound": 0.8666666666666667,
+      "upper_bound": 0.9333333333333333,
+      "count": 1,
+      "mean_confidence": 0.88585364818573,
+      "accuracy": 1.0,
+      "absolute_gap": 0.11414635181427002
+    },
+    {
+      "class": "Infiltration",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 4,
+      "mean_confidence": 0.9998234510421753,
+      "accuracy": 1.0,
+      "absolute_gap": 0.00017654895782470703
+    },
+    {
+      "class": "PortScan",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 399703,
+      "mean_confidence": 9.38989978749305e-05,
+      "accuracy": 0.00020765418594237417,
+      "absolute_gap": 0.00011375518806744367
+    },
+    {
+      "class": "PortScan",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 270,
+      "mean_confidence": 0.08570903539657593,
+      "accuracy": 0.48148149251937866,
+      "absolute_gap": 0.39577245712280273
+    },
+    {
+      "class": "PortScan",
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 80,
+      "mean_confidence": 0.17266185581684113,
+      "accuracy": 0.699999988079071,
+      "absolute_gap": 0.5273381322622299
+    },
+    {
+      "class": "PortScan",
+      "bin": 3,
+      "lower_bound": 0.2,
+      "upper_bound": 0.26666666666666666,
+      "count": 253,
+      "mean_confidence": 0.2371830940246582,
+      "accuracy": 0.9604743123054504,
+      "absolute_gap": 0.7232912182807922
+    },
+    {
+      "class": "PortScan",
+      "bin": 4,
+      "lower_bound": 0.26666666666666666,
+      "upper_bound": 0.3333333333333333,
+      "count": 232,
+      "mean_confidence": 0.3157932758331299,
+      "accuracy": 0.9870689511299133,
+      "absolute_gap": 0.6712756752967834
+    },
+    {
+      "class": "PortScan",
+      "bin": 5,
+      "lower_bound": 0.3333333333333333,
+      "upper_bound": 0.4,
+      "count": 145,
+      "mean_confidence": 0.3595350682735443,
+      "accuracy": 0.9655172228813171,
+      "absolute_gap": 0.6059821546077728
+    },
+    {
+      "class": "PortScan",
+      "bin": 6,
+      "lower_bound": 0.4,
+      "upper_bound": 0.4666666666666667,
+      "count": 53,
+      "mean_confidence": 0.439079612493515,
+      "accuracy": 0.9433962106704712,
+      "absolute_gap": 0.5043165981769562
+    },
+    {
+      "class": "PortScan",
+      "bin": 7,
+      "lower_bound": 0.4666666666666667,
+      "upper_bound": 0.5333333333333333,
+      "count": 77,
+      "mean_confidence": 0.5032088160514832,
+      "accuracy": 0.9870129823684692,
+      "absolute_gap": 0.4838041663169861
+    },
+    {
+      "class": "PortScan",
+      "bin": 8,
+      "lower_bound": 0.5333333333333333,
+      "upper_bound": 0.6,
+      "count": 125,
+      "mean_confidence": 0.5732895731925964,
+      "accuracy": 1.0,
+      "absolute_gap": 0.42671042680740356
+    },
+    {
+      "class": "PortScan",
+      "bin": 9,
+      "lower_bound": 0.6,
+      "upper_bound": 0.6666666666666666,
+      "count": 333,
+      "mean_confidence": 0.635614812374115,
+      "accuracy": 0.9909909963607788,
+      "absolute_gap": 0.3553761839866638
+    },
+    {
+      "class": "PortScan",
+      "bin": 10,
+      "lower_bound": 0.6666666666666666,
+      "upper_bound": 0.7333333333333333,
+      "count": 1012,
+      "mean_confidence": 0.7030326724052429,
+      "accuracy": 0.9871541261672974,
+      "absolute_gap": 0.28412145376205444
+    },
+    {
+      "class": "PortScan",
+      "bin": 11,
+      "lower_bound": 0.7333333333333333,
+      "upper_bound": 0.8,
+      "count": 2725,
+      "mean_confidence": 0.7802924513816833,
+      "accuracy": 0.991192638874054,
+      "absolute_gap": 0.2109001874923706
+    },
+    {
+      "class": "PortScan",
+      "bin": 12,
+      "lower_bound": 0.8,
+      "upper_bound": 0.8666666666666667,
+      "count": 5603,
+      "mean_confidence": 0.8323583006858826,
+      "accuracy": 0.9960735440254211,
+      "absolute_gap": 0.16371524333953857
+    },
+    {
+      "class": "PortScan",
+      "bin": 13,
+      "lower_bound": 0.8666666666666667,
+      "upper_bound": 0.9333333333333333,
+      "count": 627,
+      "mean_confidence": 0.8732284307479858,
+      "accuracy": 0.9936203956604004,
+      "absolute_gap": 0.12039196491241455
+    },
+    {
+      "class": "PortScan",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 12320,
+      "mean_confidence": 0.999323308467865,
+      "accuracy": 0.9997565150260925,
+      "absolute_gap": 0.00043320655822753906
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 422435,
+      "mean_confidence": 7.508343696827069e-05,
+      "accuracy": 0.0,
+      "absolute_gap": 7.508343696827069e-05
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 113,
+      "mean_confidence": 0.09244247525930405,
+      "accuracy": 0.0,
+      "absolute_gap": 0.09244247525930405
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 14,
+      "mean_confidence": 0.15600402653217316,
+      "accuracy": 0.0,
+      "absolute_gap": 0.15600402653217316
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 3,
+      "lower_bound": 0.2,
+      "upper_bound": 0.26666666666666666,
+      "count": 18,
+      "mean_confidence": 0.22154846787452698,
+      "accuracy": 0.0,
+      "absolute_gap": 0.22154846787452698
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 4,
+      "lower_bound": 0.26666666666666666,
+      "upper_bound": 0.3333333333333333,
+      "count": 23,
+      "mean_confidence": 0.30668050050735474,
+      "accuracy": 0.0,
+      "absolute_gap": 0.30668050050735474
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 5,
+      "lower_bound": 0.3333333333333333,
+      "upper_bound": 0.4,
+      "count": 4,
+      "mean_confidence": 0.3737354278564453,
+      "accuracy": 0.0,
+      "absolute_gap": 0.3737354278564453
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 6,
+      "lower_bound": 0.4,
+      "upper_bound": 0.4666666666666667,
+      "count": 2,
+      "mean_confidence": 0.4639173150062561,
+      "accuracy": 0.0,
+      "absolute_gap": 0.4639173150062561
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 7,
+      "lower_bound": 0.4666666666666667,
+      "upper_bound": 0.5333333333333333,
+      "count": 1,
+      "mean_confidence": 0.4702766239643097,
+      "accuracy": 0.0,
+      "absolute_gap": 0.4702766239643097
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 8,
+      "lower_bound": 0.5333333333333333,
+      "upper_bound": 0.6,
+      "count": 5,
+      "mean_confidence": 0.5749896764755249,
+      "accuracy": 0.0,
+      "absolute_gap": 0.5749896764755249
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 9,
+      "lower_bound": 0.6,
+      "upper_bound": 0.6666666666666666,
+      "count": 4,
+      "mean_confidence": 0.6209973096847534,
+      "accuracy": 0.0,
+      "absolute_gap": 0.6209973096847534
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 10,
+      "lower_bound": 0.6666666666666666,
+      "upper_bound": 0.7333333333333333,
+      "count": 7,
+      "mean_confidence": 0.6888653039932251,
+      "accuracy": 0.0,
+      "absolute_gap": 0.6888653039932251
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 11,
+      "lower_bound": 0.7333333333333333,
+      "upper_bound": 0.8,
+      "count": 4,
+      "mean_confidence": 0.7638862729072571,
+      "accuracy": 0.0,
+      "absolute_gap": 0.7638862729072571
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 12,
+      "lower_bound": 0.8,
+      "upper_bound": 0.8666666666666667,
+      "count": 8,
+      "mean_confidence": 0.8363900184631348,
+      "accuracy": 0.0,
+      "absolute_gap": 0.8363900184631348
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 13,
+      "lower_bound": 0.8666666666666667,
+      "upper_bound": 0.9333333333333333,
+      "count": 12,
+      "mean_confidence": 0.9165065884590149,
+      "accuracy": 0.0,
+      "absolute_gap": 0.9165065884590149
+    },
+    {
+      "class": "SSH-Patator",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 908,
+      "mean_confidence": 0.998984158039093,
+      "accuracy": 0.9713656306266785,
+      "absolute_gap": 0.02761852741241455
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 422963,
+      "mean_confidence": 0.0001429874391760677,
+      "accuracy": 4.728546173282666e-06,
+      "absolute_gap": 0.00013825889300278504
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 225,
+      "mean_confidence": 0.10639194399118423,
+      "accuracy": 0.008888889104127884,
+      "absolute_gap": 0.09750305488705635
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 19,
+      "mean_confidence": 0.15563800930976868,
+      "accuracy": 0.10526315867900848,
+      "absolute_gap": 0.05037485063076019
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 3,
+      "lower_bound": 0.2,
+      "upper_bound": 0.26666666666666666,
+      "count": 30,
+      "mean_confidence": 0.2397121787071228,
+      "accuracy": 0.30000001192092896,
+      "absolute_gap": 0.06028783321380615
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 4,
+      "lower_bound": 0.26666666666666666,
+      "upper_bound": 0.3333333333333333,
+      "count": 23,
+      "mean_confidence": 0.3001113533973694,
+      "accuracy": 0.6086956262588501,
+      "absolute_gap": 0.3085842728614807
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 5,
+      "lower_bound": 0.3333333333333333,
+      "upper_bound": 0.4,
+      "count": 35,
+      "mean_confidence": 0.3651353120803833,
+      "accuracy": 0.48571428656578064,
+      "absolute_gap": 0.12057897448539734
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 6,
+      "lower_bound": 0.4,
+      "upper_bound": 0.4666666666666667,
+      "count": 34,
+      "mean_confidence": 0.4361366629600525,
+      "accuracy": 0.44117647409439087,
+      "absolute_gap": 0.005039811134338379
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 7,
+      "lower_bound": 0.4666666666666667,
+      "upper_bound": 0.5333333333333333,
+      "count": 20,
+      "mean_confidence": 0.5005460977554321,
+      "accuracy": 0.6499999761581421,
+      "absolute_gap": 0.14945387840270996
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 8,
+      "lower_bound": 0.5333333333333333,
+      "upper_bound": 0.6,
+      "count": 17,
+      "mean_confidence": 0.5652105212211609,
+      "accuracy": 0.29411765933036804,
+      "absolute_gap": 0.27109286189079285
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 9,
+      "lower_bound": 0.6,
+      "upper_bound": 0.6666666666666666,
+      "count": 23,
+      "mean_confidence": 0.6324319243431091,
+      "accuracy": 0.6521739363670349,
+      "absolute_gap": 0.01974201202392578
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 10,
+      "lower_bound": 0.6666666666666666,
+      "upper_bound": 0.7333333333333333,
+      "count": 23,
+      "mean_confidence": 0.6997315883636475,
+      "accuracy": 0.6521739363670349,
+      "absolute_gap": 0.04755765199661255
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 11,
+      "lower_bound": 0.7333333333333333,
+      "upper_bound": 0.8,
+      "count": 22,
+      "mean_confidence": 0.7627105712890625,
+      "accuracy": 0.6363636255264282,
+      "absolute_gap": 0.12634694576263428
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 12,
+      "lower_bound": 0.8,
+      "upper_bound": 0.8666666666666667,
+      "count": 19,
+      "mean_confidence": 0.8356115818023682,
+      "accuracy": 0.6315789222717285,
+      "absolute_gap": 0.20403265953063965
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 13,
+      "lower_bound": 0.8666666666666667,
+      "upper_bound": 0.9333333333333333,
+      "count": 30,
+      "mean_confidence": 0.9034296870231628,
+      "accuracy": 0.7666666507720947,
+      "absolute_gap": 0.13676303625106812
+    },
+    {
+      "class": "Web Attack - Brute Force",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 75,
+      "mean_confidence": 0.9817792773246765,
+      "accuracy": 0.9066666960716248,
+      "absolute_gap": 0.07511258125305176
+    },
+    {
+      "class": "Web Attack - Sql Injection",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 423553,
+      "mean_confidence": 2.226625474577304e-05,
+      "accuracy": 2.360979578952538e-06,
+      "absolute_gap": 1.9905275166820502e-05
+    },
+    {
+      "class": "Web Attack - Sql Injection",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 1,
+      "mean_confidence": 0.08132530748844147,
+      "accuracy": 0.0,
+      "absolute_gap": 0.08132530748844147
+    },
+    {
+      "class": "Web Attack - Sql Injection",
+      "bin": 4,
+      "lower_bound": 0.26666666666666666,
+      "upper_bound": 0.3333333333333333,
+      "count": 1,
+      "mean_confidence": 0.29406189918518066,
+      "accuracy": 0.0,
+      "absolute_gap": 0.29406189918518066
+    },
+    {
+      "class": "Web Attack - Sql Injection",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 3,
+      "mean_confidence": 0.9769672751426697,
+      "accuracy": 0.6666666865348816,
+      "absolute_gap": 0.3103005886077881
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.06666666666666667,
+      "count": 423118,
+      "mean_confidence": 0.0001646770688239485,
+      "accuracy": 1.1817034646810498e-05,
+      "absolute_gap": 0.000152860034177138
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 1,
+      "lower_bound": 0.06666666666666667,
+      "upper_bound": 0.13333333333333333,
+      "count": 121,
+      "mean_confidence": 0.09404768794775009,
+      "accuracy": 0.03305784985423088,
+      "absolute_gap": 0.06098983809351921
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 2,
+      "lower_bound": 0.13333333333333333,
+      "upper_bound": 0.2,
+      "count": 38,
+      "mean_confidence": 0.16638875007629395,
+      "accuracy": 0.15789473056793213,
+      "absolute_gap": 0.008494019508361816
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 3,
+      "lower_bound": 0.2,
+      "upper_bound": 0.26666666666666666,
+      "count": 43,
+      "mean_confidence": 0.2346908003091812,
+      "accuracy": 0.1627907007932663,
+      "absolute_gap": 0.07190009951591492
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 4,
+      "lower_bound": 0.26666666666666666,
+      "upper_bound": 0.3333333333333333,
+      "count": 43,
+      "mean_confidence": 0.29862087965011597,
+      "accuracy": 0.1860465109348297,
+      "absolute_gap": 0.11257436871528625
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 5,
+      "lower_bound": 0.3333333333333333,
+      "upper_bound": 0.4,
+      "count": 27,
+      "mean_confidence": 0.3670337498188019,
+      "accuracy": 0.2222222238779068,
+      "absolute_gap": 0.14481152594089508
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 6,
+      "lower_bound": 0.4,
+      "upper_bound": 0.4666666666666667,
+      "count": 26,
+      "mean_confidence": 0.43257781863212585,
+      "accuracy": 0.3461538553237915,
+      "absolute_gap": 0.08642396330833435
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 7,
+      "lower_bound": 0.4666666666666667,
+      "upper_bound": 0.5333333333333333,
+      "count": 27,
+      "mean_confidence": 0.49908992648124695,
+      "accuracy": 0.29629629850387573,
+      "absolute_gap": 0.20279362797737122
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 8,
+      "lower_bound": 0.5333333333333333,
+      "upper_bound": 0.6,
+      "count": 22,
+      "mean_confidence": 0.5625857710838318,
+      "accuracy": 0.3636363744735718,
+      "absolute_gap": 0.19894939661026
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 9,
+      "lower_bound": 0.6,
+      "upper_bound": 0.6666666666666666,
+      "count": 31,
+      "mean_confidence": 0.6372095942497253,
+      "accuracy": 0.3870967626571655,
+      "absolute_gap": 0.2501128315925598
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 10,
+      "lower_bound": 0.6666666666666666,
+      "upper_bound": 0.7333333333333333,
+      "count": 22,
+      "mean_confidence": 0.6983276605606079,
+      "accuracy": 0.22727273404598236,
+      "absolute_gap": 0.47105492651462555
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 11,
+      "lower_bound": 0.7333333333333333,
+      "upper_bound": 0.8,
+      "count": 22,
+      "mean_confidence": 0.757783830165863,
+      "accuracy": 0.5909090638160706,
+      "absolute_gap": 0.16687476634979248
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 12,
+      "lower_bound": 0.8,
+      "upper_bound": 0.8666666666666667,
+      "count": 5,
+      "mean_confidence": 0.8381990194320679,
+      "accuracy": 0.0,
+      "absolute_gap": 0.8381990194320679
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 13,
+      "lower_bound": 0.8666666666666667,
+      "upper_bound": 0.9333333333333333,
+      "count": 3,
+      "mean_confidence": 0.881028413772583,
+      "accuracy": 0.0,
+      "absolute_gap": 0.881028413772583
+    },
+    {
+      "class": "Web Attack - XSS",
+      "bin": 14,
+      "lower_bound": 0.9333333333333333,
+      "upper_bound": 1.0,
+      "count": 10,
+      "mean_confidence": 0.9728376269340515,
+      "accuracy": 0.699999988079071,
+      "absolute_gap": 0.27283763885498047
+    }
+  ],
+  "model_status": "frozen",
+  "calibrator_fitted": false,
+  "retrained": false,
+  "test_split_accessed": false,
+  "limitations": [
+    "This is an uncalibrated baseline, not a calibration improvement.",
+    "Top-label ECE depends on the selected bin count and boundaries.",
+    "Classwise one-vs-rest ECE is also bin-dependent.",
+    "Rare classes have limited support and unstable calibration estimates.",
+    "Validation results are not a substitute for a new independent evaluation.",
+    "No calibration mapping was fitted."
+  ],
+  "elapsed_seconds": 220.7
+}

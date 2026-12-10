@@ -2,6 +2,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.api.datasets import router as datasets_router
+from app.api.inference import router as inference_router
 
 app = FastAPI(
     title="AEGIS-IDS API",
@@ -21,6 +22,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 app.include_router(datasets_router)
+app.include_router(inference_router)
 
 @app.get("/health", tags=["system"])
 def health_check() -> dict[str, str]:

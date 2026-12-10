@@ -1,0 +1,55 @@
+{
+  "experiments": {
+    "SGD unweighted": {
+      "macro_f1": 0.10648469381588509,
+      "weighted_f1": 0.7964319477176738,
+      "accuracy": 0.825492612581984
+    },
+    "SGD weighted": {
+      "macro_f1": 0.11570608128324336,
+      "weighted_f1": 0.8029884108676587,
+      "accuracy": 0.8267037808281275
+    },
+    "SGD weighted shuffled": {
+      "macro_f1": 0.17641245220807858,
+      "weighted_f1": 0.8147010961427885,
+      "accuracy": 0.8494468290057088
+    },
+    "HistGradientBoosting": {
+      "macro_f1": 0.8460261504036538,
+      "weighted_f1": 0.9943348100976028,
+      "accuracy": 0.994107064439817
+    }
+  },
+  "ranking_by_validation_macro_f1": [
+    {
+      "rank": 1,
+      "model": "HistGradientBoosting",
+      "macro_f1": 0.8460261504036538,
+      "weighted_f1": 0.9943348100976028,
+      "accuracy": 0.994107064439817
+    },
+    {
+      "rank": 2,
+      "model": "SGD weighted shuffled",
+      "macro_f1": 0.17641245220807858,
+      "weighted_f1": 0.8147010961427885,
+      "accuracy": 0.8494468290057088
+    },
+    {
+      "rank": 3,
+      "model": "SGD weighted",
+      "macro_f1": 0.11570608128324336,
+      "weighted_f1": 0.8029884108676587,
+      "accuracy": 0.8267037808281275
+    },
+    {
+      "rank": 4,
+      "model": "SGD unweighted",
+      "macro_f1": 0.10648469381588509,
+      "weighted_f1": 0.7964319477176738,
+      "accuracy": 0.825492612581984
+    }
+  ],
+  "test_split_accessed": false
+}

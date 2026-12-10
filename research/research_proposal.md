@@ -1,47 +1,98 @@
-# Research Proposal — AEGIS-IDS
+# Research Proposal and Progress — AEGIS-IDS
 
 ## Working title
-An Explainable Hybrid Machine Learning Framework for Network Intrusion Detection Under Distribution Shift
+
+An Explainable Machine Learning Framework for Network Intrusion Detection: Feature Dependence, Robustness, and Calibration
 
 ## Background
-Network intrusion detection systems must distinguish benign from suspicious traffic while coping with class imbalance, evolving traffic distributions, and the operational cost of false alerts.
+
+Network intrusion detection systems must distinguish benign from suspicious traffic while coping with class imbalance, changing traffic distributions, and the operational cost of false alerts.
+
+Benchmark performance alone does not establish generalization to other datasets or real network environments.
 
 ## Problem statement
-A model evaluated on a convenient random split may not perform reliably when traffic distributions change. Combining supervised classification and anomaly detection may help, but any benefit must be established through controlled experiments rather than assumed.
+
+A model evaluated on a single benchmark may learn dataset-specific patterns and produce unreliable predictions for underrepresented classes. Feature dependence, calibration errors, and robustness to input changes must therefore be investigated alongside aggregate classification performance.
 
 ## Aim
-Design and evaluate a reproducible hybrid detection framework, with explainability, calibration, and drift analysis.
 
-## Research questions
+Develop and rigorously evaluate a reproducible defensive intrusion detection platform, investigating classification performance, anomaly detection, feature dependence, prediction sensitivity, robustness, and probability calibration.
+
+## Research questions and progress
+
 1. Does hybrid scoring improve detection performance over supervised-only and anomaly-only baselines?
+
+   Status: Supervised and anomaly-detection experiments were conducted separately. A validated hybrid performance advantage has not been established.
+
 2. How does performance change under temporal or cross-dataset evaluation?
+
+   Status: Not yet established. Independent external-dataset evaluation remains future work.
+
 3. How well calibrated are model probabilities?
+
+   Status: Investigated through aggregate and class-conditional calibration analyses. Significant class-specific overconfidence was identified.
+
 4. Can local explanations help characterize model decisions and failure cases?
+
+   Status: Investigated through reference-based local feature ablation and error analysis. These methods measure prediction sensitivity, not causal attribution.
+
 5. Can drift indicators provide useful warnings of changing input distributions?
 
-## Proposed methodology
-1. Review relevant intrusion detection, anomaly detection, explainability, calibration, and concept-drift literature.
-2. Inspect and document CIC-IDS2017.
-3. Establish leakage-aware preprocessing and evaluation splits.
-4. Train simple supervised baselines before more complex models.
-5. Evaluate Isolation Forest and an autoencoder as anomaly detectors.
-6. Define and tune a hybrid score using validation data only.
-7. Evaluate explanations, calibration, and drift on held-out data.
-8. Report uncertainty, limitations, and reproducibility details.
+   Status: Not yet evaluated as a validated operational drift-monitoring system.
 
-## Evaluation
-Report precision, recall, F1, PR-AUC, false-positive rate, false-negative rate, confusion matrices, calibration measures, and inference time where appropriate. Include per-class results for imbalanced or multiclass settings.
+## Completed research
 
-## Threats to validity
-Potential issues include duplicated or correlated flows, dataset-specific artifacts, label quality, temporal leakage, class imbalance, preprocessing leakage, and limited representativeness of benchmark datasets.
+Research phases 3–14 investigated:
 
-## Expected outputs
-- Reproducible preprocessing pipeline
-- Baseline and hybrid model implementations
-- Experiment configurations and results
-- Explainability and reliability analysis
-- Functional defensive analysis application
-- Final technical report
+- Supervised multiclass model comparison and seed stability.
+- Isolation Forest anomaly detection.
+- Feature importance and Destination Port dependence.
+- Synthetic perturbation and missingness experiments.
+- Negative-value sensitivity analysis.
+- Feature association and permutation testing.
+- Local prediction sensitivity and reference dependence.
+- Probability calibration and class-specific confidence errors.
+- Confusion-pair and error root-cause analysis.
+- Inference API integration and software testing.
+- Consolidation of research findings and limitations.
+
+Detailed findings are in `reports/phase14_research_synthesis.md`.
+
+## Main measured result
+
+The frozen HistGradientBoosting model achieved the following results on the held-out CIC-IDS2017 test split, evaluated once:
+
+- Accuracy: 0.993755
+- Macro F1: 0.854051
+- Weighted F1: 0.993992
+
+The difference between aggregate and macro performance highlights the importance of class-wise evaluation. Several minority classes remain substantially more difficult to classify.
+
+## Current limitations
+
+- Evaluation is based on CIC-IDS2017.
+- External-dataset and temporal generalization remain untested.
+- The experiments do not establish a hybrid model advantage.
+- Synthetic robustness experiments do not establish real-world robustness.
+- Local feature ablation is reference-dependent.
+- Some classes exhibit substantial calibration errors.
+- Operational deployment has not been validated.
+
+## Next research phase
+
+Phase 15 — External Dataset Generalization.
+
+Before running external evaluation:
+1. Select an independently sourced dataset.
+2. Inspect its provenance, license, labels, and collection methodology.
+3. Document feature compatibility with the frozen model.
+4. Define an explicit feature mapping and missing-feature policy.
+5. Establish a leakage-aware evaluation protocol.
+6. Freeze the protocol before examining model performance.
+7. Report incompatible features and limitations rather than silently manufacturing equivalent inputs.
+
+The CIC-IDS2017 held-out test set must remain untouched.
 
 ## Novelty statement
-No novelty claim is made at this stage. A literature review and experimental comparison are required before identifying a defensible contribution.
+
+No claim of scientific novelty is made at this stage. A literature review and independent comparative evaluation are required before proposing a novel contribution.

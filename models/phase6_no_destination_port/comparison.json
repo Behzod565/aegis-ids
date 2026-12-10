@@ -1,0 +1,20 @@
+{
+  "original_77_feature_model": {
+    "accuracy": 0.994107064439817,
+    "macro_f1": 0.8460261504036538,
+    "weighted_f1": 0.9943348100976028
+  },
+  "without_destination_port_76_features": {
+    "accuracy": 0.9951624098706671,
+    "macro_f1": 0.7746584332621591,
+    "weighted_f1": 0.9956445260214796
+  },
+  "delta_without_port_minus_original": {
+    "accuracy": 0.0010553454308500632,
+    "macro_f1": -0.0713677171414947,
+    "weighted_f1": 0.001309715923876742
+  },
+  "validation_records_match": true,
+  "class_order_matches": true,
+  "test_split_accessed": false
+}

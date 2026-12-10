@@ -1,0 +1,26 @@
+{
+  "port_feature": "Destination Port",
+  "records_with_valid_port": 423558,
+  "unique_ports": 29618,
+  "classes": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "Heartbleed",
+    "Infiltration",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack - Brute Force",
+    "Web Attack - Sql Injection",
+    "Web Attack - XSS"
+  ],
+  "port_label_mutual_information_bits": 0.6292751079491367,
+  "port_entropy_bits": 5.435383256597571,
+  "label_entropy_bits": 1.1027261887830027,
+  "normalized_mutual_information": 0.5706539976561371
+}

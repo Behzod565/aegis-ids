@@ -1,0 +1,38 @@
+{
+  "phase": "10.3",
+  "evaluation_split": "validation",
+  "records_checked": 43,
+  "class_coverage": {
+    "BENIGN": 3,
+    "Bot": 3,
+    "DDoS": 3,
+    "DoS GoldenEye": 3,
+    "DoS Hulk": 3,
+    "DoS Slowhttptest": 3,
+    "DoS slowloris": 3,
+    "FTP-Patator": 3,
+    "Heartbleed": 1,
+    "Infiltration": 3,
+    "PortScan": 3,
+    "SSH-Patator": 3,
+    "Web Attack - Brute Force": 3,
+    "Web Attack - Sql Injection": 3,
+    "Web Attack - XSS": 3
+  },
+  "prediction_mismatches": [],
+  "checks": {
+    "model_info": true,
+    "feature_order": true,
+    "missing_feature_rejected": true,
+    "extra_feature_rejected": true,
+    "invalid_type_rejected": true,
+    "null_input_rejected": true,
+    "prediction_consistency": true
+  },
+  "all_checks_passed": true,
+  "model": "phase3_hist_gradient",
+  "model_status": "frozen",
+  "retrained": false,
+  "test_split_accessed": false,
+  "limitations": "Integration consistency test, not a new model performance estimate. Records are selected from the beginning of each class's validation sequence and are not a random performance sample."
+}

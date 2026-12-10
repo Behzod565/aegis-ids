@@ -1,0 +1,51 @@
+{
+  "phase": 4,
+  "evaluation": "validation",
+  "test_split_accessed": false,
+  "validation_records": 423558,
+  "methods": {
+    "supervised_baseline": {
+      "accuracy": 0.9945084262367846,
+      "precision": 0.9835174089848168,
+      "recall": 0.988440704198104,
+      "f1": 0.9859729107114859,
+      "macro_f1": 0.9912794096456676,
+      "false_positive_rate": 0.004019316188162674,
+      "true_negatives": 339484,
+      "false_positives": 1370,
+      "false_negatives": 956,
+      "true_positives": 81748
+    },
+    "isolation_forest": {
+      "accuracy": 0.815156365834195,
+      "precision": 0.704372799703539,
+      "recall": 0.09193025730315342,
+      "f1": 0.16263449485550494,
+      "macro_f1": 0.5293731590434516,
+      "false_positive_rate": 0.009361779530238753,
+      "true_negatives": 337663,
+      "false_positives": 3191,
+      "false_negatives": 75101,
+      "true_positives": 7603,
+      "roc_auc": 0.7509165150721426,
+      "average_precision": 0.48234180940451427
+    },
+    "hybrid": {
+      "accuracy": 0.986976990164275,
+      "precision": 0.947165963757705,
+      "recall": 0.988440704198104,
+      "f1": 0.9673632641469245,
+      "macro_f1": 0.9796144093465649,
+      "false_positive_rate": 0.013378161910964812,
+      "true_negatives": 336294,
+      "false_positives": 4560,
+      "false_negatives": 956,
+      "true_positives": 81748
+    }
+  },
+  "threshold_calibration": {
+    "data": "BENIGN training records only",
+    "quantile": 0.99,
+    "threshold": 0.6480759422162282
+  }
+}

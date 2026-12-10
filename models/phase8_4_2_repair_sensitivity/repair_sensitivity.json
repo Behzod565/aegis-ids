@@ -1,0 +1,170 @@
+{
+  "experiment": "Phase 8.4.2 - Controlled Feature-Repair Sensitivity",
+  "model": "Frozen Phase 3 HistGradientBoostingClassifier",
+  "validation_records_scanned": 423558,
+  "extreme_records": 5,
+  "clean_benign_records_for_medians": 340849,
+  "median_replacements": {
+    "Fwd Header Length": 64.0,
+    "Bwd Header Length": 40.0,
+    "min_seg_size_forward": 20.0
+  },
+  "threshold": -1000000,
+  "records": [
+    {
+      "validation_position": 105573,
+      "actual": "BENIGN",
+      "original_features": {
+        "Fwd Header Length": -83885081.0,
+        "Bwd Header Length": -83885081.0,
+        "min_seg_size_forward": -83885313.0
+      },
+      "original": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.9986076895621099,
+        "benign_probability": 0.9986076895621099
+      },
+      "zero_replacement": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.9986076895621099,
+        "benign_probability": 0.9986076895621099
+      },
+      "median_replacement": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.9986252790740553,
+        "benign_probability": 0.9986252790740553
+      }
+    },
+    {
+      "validation_position": 105574,
+      "actual": "BENIGN",
+      "original_features": {
+        "Fwd Header Length": -167770458.0,
+        "Bwd Header Length": -83885145.0,
+        "min_seg_size_forward": -83885313.0
+      },
+      "original": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.9986709749808825,
+        "benign_probability": 0.9986709749808825
+      },
+      "zero_replacement": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.9986709749808825,
+        "benign_probability": 0.9986709749808825
+      },
+      "median_replacement": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.9986924914988832,
+        "benign_probability": 0.9986924914988832
+      }
+    },
+    {
+      "validation_position": 105575,
+      "actual": "BENIGN",
+      "original_features": {
+        "Fwd Header Length": -167770490.0,
+        "Bwd Header Length": -167770490.0,
+        "min_seg_size_forward": -83885313.0
+      },
+      "original": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.99891223390228,
+        "benign_probability": 0.99891223390228
+      },
+      "zero_replacement": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.99891223390228,
+        "benign_probability": 0.99891223390228
+      },
+      "median_replacement": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.9989298341444659,
+        "benign_probability": 0.9989298341444659
+      }
+    },
+    {
+      "validation_position": 105577,
+      "actual": "BENIGN",
+      "original_features": {
+        "Fwd Header Length": -83885011.0,
+        "Bwd Header Length": -83885011.0,
+        "min_seg_size_forward": -83885313.0
+      },
+      "original": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.9990040439133192,
+        "benign_probability": 0.9990040439133192
+      },
+      "zero_replacement": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.9990040439133192,
+        "benign_probability": 0.9990040439133192
+      },
+      "median_replacement": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.9990216473909583,
+        "benign_probability": 0.9990216473909583
+      }
+    },
+    {
+      "validation_position": 253566,
+      "actual": "BENIGN",
+      "original_features": {
+        "Fwd Header Length": -1073741218.0,
+        "Bwd Header Length": -1073741218.0,
+        "min_seg_size_forward": -536870661.0
+      },
+      "original": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.999282343287554,
+        "benign_probability": 0.999282343287554
+      },
+      "zero_replacement": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.999282343287554,
+        "benign_probability": 0.999282343287554
+      },
+      "median_replacement": {
+        "actual": "BENIGN",
+        "predicted": "BENIGN",
+        "correct": true,
+        "max_confidence": 0.9992883553991544,
+        "benign_probability": 0.9992883553991544
+      }
+    }
+  ],
+  "training_performed": false,
+  "test_split_accessed": false,
+  "dataset_modified": false,
+  "model_modified": false,
+  "interpretation_limit": "Synthetic feature interventions measure prediction sensitivity; they do not establish the correct repaired values or prove that the original records are harmless."
+}

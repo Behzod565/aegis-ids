@@ -1,0 +1,313 @@
+{
+  "sample_size": 100000,
+  "features": [
+    {
+      "feature": "Destination Port",
+      "observed_mi_bits": 0.6326861332940802
+    },
+    {
+      "feature": "Flow Duration",
+      "observed_mi_bits": 0.319926042884545
+    },
+    {
+      "feature": "Total Fwd Packets",
+      "observed_mi_bits": 0.2739530161617502
+    },
+    {
+      "feature": "Total Backward Packets",
+      "observed_mi_bits": 0.2879759854718337
+    },
+    {
+      "feature": "Total Length of Fwd Packets",
+      "observed_mi_bits": 0.3754021723246135
+    },
+    {
+      "feature": "Total Length of Bwd Packets",
+      "observed_mi_bits": 0.397078988696144
+    },
+    {
+      "feature": "Fwd Packet Length Max",
+      "observed_mi_bits": 0.3701763099858459
+    },
+    {
+      "feature": "Fwd Packet Length Min",
+      "observed_mi_bits": 0.18491293331058878
+    },
+    {
+      "feature": "Fwd Packet Length Mean",
+      "observed_mi_bits": 0.30972874034149384
+    },
+    {
+      "feature": "Fwd Packet Length Std",
+      "observed_mi_bits": 0.19995430885601387
+    },
+    {
+      "feature": "Bwd Packet Length Max",
+      "observed_mi_bits": 0.41081488339000244
+    },
+    {
+      "feature": "Bwd Packet Length Min",
+      "observed_mi_bits": 0.14527178881597647
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "observed_mi_bits": 0.4501421508078501
+    },
+    {
+      "feature": "Bwd Packet Length Std",
+      "observed_mi_bits": 0.3641825048594251
+    },
+    {
+      "feature": "Flow Bytes/s",
+      "observed_mi_bits": 0.3583274260869148
+    },
+    {
+      "feature": "Flow Packets/s",
+      "observed_mi_bits": 0.3784037611030388
+    },
+    {
+      "feature": "Flow IAT Mean",
+      "observed_mi_bits": 0.3502339016314972
+    },
+    {
+      "feature": "Flow IAT Std",
+      "observed_mi_bits": 0.3327275276376343
+    },
+    {
+      "feature": "Flow IAT Max",
+      "observed_mi_bits": 0.38570032132185933
+    },
+    {
+      "feature": "Flow IAT Min",
+      "observed_mi_bits": 0.1808062164207505
+    },
+    {
+      "feature": "Fwd IAT Total",
+      "observed_mi_bits": 0.3060075501215027
+    },
+    {
+      "feature": "Fwd IAT Mean",
+      "observed_mi_bits": 0.3711729274426918
+    },
+    {
+      "feature": "Fwd IAT Std",
+      "observed_mi_bits": 0.2365111143935743
+    },
+    {
+      "feature": "Fwd IAT Max",
+      "observed_mi_bits": 0.3702889217752736
+    },
+    {
+      "feature": "Fwd IAT Min",
+      "observed_mi_bits": 0.20019250655932835
+    },
+    {
+      "feature": "Bwd IAT Total",
+      "observed_mi_bits": 0.18068225482153766
+    },
+    {
+      "feature": "Bwd IAT Mean",
+      "observed_mi_bits": 0.18175647954402033
+    },
+    {
+      "feature": "Bwd IAT Std",
+      "observed_mi_bits": 0.1616319355793803
+    },
+    {
+      "feature": "Bwd IAT Max",
+      "observed_mi_bits": 0.17648525275258112
+    },
+    {
+      "feature": "Bwd IAT Min",
+      "observed_mi_bits": 0.15049715125348193
+    },
+    {
+      "feature": "Fwd PSH Flags",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "Bwd PSH Flags",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "Fwd URG Flags",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "Bwd URG Flags",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "Fwd Header Length",
+      "observed_mi_bits": 0.3740074391186977
+    },
+    {
+      "feature": "Bwd Header Length",
+      "observed_mi_bits": 0.4517397391025401
+    },
+    {
+      "feature": "Fwd Packets/s",
+      "observed_mi_bits": 0.3837747887299585
+    },
+    {
+      "feature": "Bwd Packets/s",
+      "observed_mi_bits": 0.29404640128756815
+    },
+    {
+      "feature": "Min Packet Length",
+      "observed_mi_bits": 0.194822228583355
+    },
+    {
+      "feature": "Max Packet Length",
+      "observed_mi_bits": 0.4146017146666855
+    },
+    {
+      "feature": "Packet Length Mean",
+      "observed_mi_bits": 0.46384418671445893
+    },
+    {
+      "feature": "Packet Length Std",
+      "observed_mi_bits": 0.45564711832386284
+    },
+    {
+      "feature": "Packet Length Variance",
+      "observed_mi_bits": 0.4553301750815649
+    },
+    {
+      "feature": "FIN Flag Count",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "SYN Flag Count",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "RST Flag Count",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "PSH Flag Count",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "ACK Flag Count",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "URG Flag Count",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "CWE Flag Count",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "ECE Flag Count",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "Down/Up Ratio",
+      "observed_mi_bits": 0.016125053832464313
+    },
+    {
+      "feature": "Average Packet Size",
+      "observed_mi_bits": 0.4650368015073588
+    },
+    {
+      "feature": "Avg Fwd Segment Size",
+      "observed_mi_bits": 0.30972874034149384
+    },
+    {
+      "feature": "Avg Bwd Segment Size",
+      "observed_mi_bits": 0.4501421508078501
+    },
+    {
+      "feature": "Fwd Avg Bytes/Bulk",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "Fwd Avg Packets/Bulk",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "Fwd Avg Bulk Rate",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "Bwd Avg Bytes/Bulk",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "Bwd Avg Packets/Bulk",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "Bwd Avg Bulk Rate",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "Subflow Fwd Packets",
+      "observed_mi_bits": 0.2739530161617502
+    },
+    {
+      "feature": "Subflow Fwd Bytes",
+      "observed_mi_bits": 0.3754021723246135
+    },
+    {
+      "feature": "Subflow Bwd Packets",
+      "observed_mi_bits": 0.2879759854718337
+    },
+    {
+      "feature": "Subflow Bwd Bytes",
+      "observed_mi_bits": 0.397078988696144
+    },
+    {
+      "feature": "Init_Win_bytes_forward",
+      "observed_mi_bits": 0.33295936456560565
+    },
+    {
+      "feature": "Init_Win_bytes_backward",
+      "observed_mi_bits": 0.41611011366496864
+    },
+    {
+      "feature": "act_data_pkt_fwd",
+      "observed_mi_bits": 0.1707103672339269
+    },
+    {
+      "feature": "min_seg_size_forward",
+      "observed_mi_bits": 0.27578769663428676
+    },
+    {
+      "feature": "Active Mean",
+      "observed_mi_bits": 0.15504906237002264
+    },
+    {
+      "feature": "Active Std",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "Active Max",
+      "observed_mi_bits": 0.15526551845829267
+    },
+    {
+      "feature": "Active Min",
+      "observed_mi_bits": 0.15781753889085615
+    },
+    {
+      "feature": "Idle Mean",
+      "observed_mi_bits": 0.20365105556918417
+    },
+    {
+      "feature": "Idle Std",
+      "observed_mi_bits": 0.0
+    },
+    {
+      "feature": "Idle Max",
+      "observed_mi_bits": 0.20600825162867847
+    },
+    {
+      "feature": "Idle Min",
+      "observed_mi_bits": 0.1967213332614787
+    }
+  ]
+}

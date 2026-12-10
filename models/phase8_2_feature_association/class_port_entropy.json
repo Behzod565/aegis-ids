@@ -1,0 +1,229 @@
+{
+  "records": 423558,
+  "port_feature": "Destination Port",
+  "classes": {
+    "BENIGN": {
+      "support": 340854,
+      "valid_port_records": 340854,
+      "unique_ports": 29596,
+      "dominant_port": "53",
+      "dominant_port_count": 144330,
+      "dominant_port_share": 0.423436427326656,
+      "port_entropy_bits": 5.28279689938267,
+      "normalized_port_entropy": 0.35566930219958387,
+      "top_10_ports": {
+        "53": 144330,
+        "443": 73571,
+        "80": 36081,
+        "123": 3707,
+        "22": 1618,
+        "137": 957,
+        "389": 928,
+        "21": 780,
+        "465": 765,
+        "88": 758
+      }
+    },
+    "Bot": {
+      "support": 295,
+      "valid_port_records": 295,
+      "unique_ports": 100,
+      "dominant_port": "8080",
+      "dominant_port_count": 196,
+      "dominant_port_share": 0.6644067796610169,
+      "port_entropy_bits": 3.145306298667574,
+      "normalized_port_entropy": 0.47341577072489627,
+      "top_10_ports": {
+        "8080": 196,
+        "1845": 1,
+        "2106": 1,
+        "2354": 1,
+        "2363": 1,
+        "2572": 1,
+        "2575": 1,
+        "2748": 1,
+        "2750": 1,
+        "2844": 1
+      }
+    },
+    "DDoS": {
+      "support": 19203,
+      "valid_port_records": 19203,
+      "unique_ports": 1,
+      "dominant_port": "80",
+      "dominant_port_count": 19203,
+      "dominant_port_share": 1.0,
+      "port_entropy_bits": -0.0,
+      "normalized_port_entropy": 0.0,
+      "top_10_ports": {
+        "80": 19203
+      }
+    },
+    "DoS GoldenEye": {
+      "support": 1544,
+      "valid_port_records": 1544,
+      "unique_ports": 1,
+      "dominant_port": "80",
+      "dominant_port_count": 1544,
+      "dominant_port_share": 1.0,
+      "port_entropy_bits": -0.0,
+      "normalized_port_entropy": 0.0,
+      "top_10_ports": {
+        "80": 1544
+      }
+    },
+    "DoS Hulk": {
+      "support": 33878,
+      "valid_port_records": 33878,
+      "unique_ports": 1,
+      "dominant_port": "80",
+      "dominant_port_count": 33878,
+      "dominant_port_share": 1.0,
+      "port_entropy_bits": -0.0,
+      "normalized_port_entropy": 0.0,
+      "top_10_ports": {
+        "80": 33878
+      }
+    },
+    "DoS Slowhttptest": {
+      "support": 825,
+      "valid_port_records": 825,
+      "unique_ports": 1,
+      "dominant_port": "80",
+      "dominant_port_count": 825,
+      "dominant_port_share": 1.0,
+      "port_entropy_bits": -0.0,
+      "normalized_port_entropy": 0.0,
+      "top_10_ports": {
+        "80": 825
+      }
+    },
+    "DoS slowloris": {
+      "support": 870,
+      "valid_port_records": 870,
+      "unique_ports": 1,
+      "dominant_port": "80",
+      "dominant_port_count": 870,
+      "dominant_port_share": 1.0,
+      "port_entropy_bits": -0.0,
+      "normalized_port_entropy": 0.0,
+      "top_10_ports": {
+        "80": 870
+      }
+    },
+    "FTP-Patator": {
+      "support": 1190,
+      "valid_port_records": 1190,
+      "unique_ports": 1,
+      "dominant_port": "21",
+      "dominant_port_count": 1190,
+      "dominant_port_share": 1.0,
+      "port_entropy_bits": -0.0,
+      "normalized_port_entropy": 0.0,
+      "top_10_ports": {
+        "21": 1190
+      }
+    },
+    "Heartbleed": {
+      "support": 1,
+      "valid_port_records": 1,
+      "unique_ports": 1,
+      "dominant_port": "444",
+      "dominant_port_count": 1,
+      "dominant_port_share": 1.0,
+      "port_entropy_bits": -0.0,
+      "normalized_port_entropy": 0.0,
+      "top_10_ports": {
+        "444": 1
+      }
+    },
+    "Infiltration": {
+      "support": 6,
+      "valid_port_records": 6,
+      "unique_ports": 1,
+      "dominant_port": "444",
+      "dominant_port_count": 6,
+      "dominant_port_share": 1.0,
+      "port_entropy_bits": -0.0,
+      "normalized_port_entropy": 0.0,
+      "top_10_ports": {
+        "444": 6
+      }
+    },
+    "PortScan": {
+      "support": 23683,
+      "valid_port_records": 23683,
+      "unique_ports": 998,
+      "dominant_port": "1030",
+      "dominant_port_count": 54,
+      "dominant_port_share": 0.002280116539289786,
+      "port_entropy_bits": 9.883681777010757,
+      "normalized_port_entropy": 0.9920490760634191,
+      "top_10_ports": {
+        "1030": 54,
+        "80": 54,
+        "9877": 54,
+        "1658": 53,
+        "6003": 49,
+        "1052": 47,
+        "1119": 47,
+        "3814": 47,
+        "5405": 47,
+        "1461": 46
+      }
+    },
+    "SSH-Patator": {
+      "support": 882,
+      "valid_port_records": 882,
+      "unique_ports": 1,
+      "dominant_port": "22",
+      "dominant_port_count": 882,
+      "dominant_port_share": 1.0,
+      "port_entropy_bits": -0.0,
+      "normalized_port_entropy": 0.0,
+      "top_10_ports": {
+        "22": 882
+      }
+    },
+    "Web Attack - Brute Force": {
+      "support": 226,
+      "valid_port_records": 226,
+      "unique_ports": 1,
+      "dominant_port": "80",
+      "dominant_port_count": 226,
+      "dominant_port_share": 1.0,
+      "port_entropy_bits": -0.0,
+      "normalized_port_entropy": 0.0,
+      "top_10_ports": {
+        "80": 226
+      }
+    },
+    "Web Attack - Sql Injection": {
+      "support": 3,
+      "valid_port_records": 3,
+      "unique_ports": 1,
+      "dominant_port": "80",
+      "dominant_port_count": 3,
+      "dominant_port_share": 1.0,
+      "port_entropy_bits": -0.0,
+      "normalized_port_entropy": 0.0,
+      "top_10_ports": {
+        "80": 3
+      }
+    },
+    "Web Attack - XSS": {
+      "support": 98,
+      "valid_port_records": 98,
+      "unique_ports": 1,
+      "dominant_port": "80",
+      "dominant_port_count": 98,
+      "dominant_port_share": 1.0,
+      "port_entropy_bits": -0.0,
+      "normalized_port_entropy": 0.0,
+      "top_10_ports": {
+        "80": 98
+      }
+    }
+  },
+  "entropy_unit": "bits"
+}

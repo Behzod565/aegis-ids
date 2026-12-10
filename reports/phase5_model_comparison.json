@@ -1,0 +1,213 @@
+{
+  "phase": 5,
+  "evaluation_split": "validation",
+  "validation_records": 423558,
+  "test_split_accessed": false,
+  "class_count": 15,
+  "multiclass": {
+    "baseline": {
+      "accuracy": 0.825492612581984,
+      "macro_f1": 0.10648469381588509,
+      "weighted_f1": 0.7964319477176738,
+      "training_records": 1976607,
+      "training_seconds": 650.4635039230016
+    },
+    "baseline_weighted": {
+      "accuracy": 0.8267037808281275,
+      "macro_f1": 0.11570608128324336,
+      "weighted_f1": 0.8029884108676587,
+      "training_records": 1976607,
+      "training_seconds": 615.5637613339968
+    },
+    "baseline_weighted_shuffled": {
+      "accuracy": 0.8494468290057088,
+      "macro_f1": 0.17641245220807858,
+      "weighted_f1": 0.8147010961427885,
+      "training_records": 1976607,
+      "training_seconds": 381.6313788359985
+    },
+    "phase3_hist_gradient": {
+      "accuracy": 0.994107064439817,
+      "macro_f1": 0.8460261504036538,
+      "weighted_f1": 0.9943348100976028,
+      "training_records": 67732,
+      "training_seconds": 27.05801749229431
+    },
+    "phase3_hist_gradient_seed_43": {
+      "accuracy": 0.9971621360002644,
+      "macro_f1": 0.8300306578613367,
+      "weighted_f1": 0.9974017938155461,
+      "training_records": 67732,
+      "training_seconds": 22.145657300949097
+    },
+    "phase3_hist_gradient_seed_44": {
+      "accuracy": 0.9958116716010558,
+      "macro_f1": 0.8220064355473332,
+      "weighted_f1": 0.996158329543523,
+      "training_records": 67732,
+      "training_seconds": 23.121449947357178
+    }
+  },
+  "hgb_seed_stability": {
+    "macro_f1_mean": 0.8326877479374413,
+    "macro_f1_population_std": 0.009984380174356914,
+    "macro_f1_min": 0.8220064355473332,
+    "macro_f1_max": 0.8460261504036538,
+    "accuracy_mean": 0.9956936240137124,
+    "weighted_f1_mean": 0.9959649778188906
+  },
+  "hgb_per_class": {
+    "BENIGN": {
+      "f1_mean": 0.9975575926290821,
+      "f1_population_std": 0.0007722397273111897,
+      "support": 340854.0,
+      "seed_f1": [
+        0.9965859085798495,
+        0.9984751798053871,
+        0.9976116895020094
+      ]
+    },
+    "Bot": {
+      "f1_mean": 0.568999460966293,
+      "f1_population_std": 0.0334231341875014,
+      "support": 295.0,
+      "seed_f1": [
+        0.591919191919192,
+        0.5933400605449042,
+        0.5217391304347826
+      ]
+    },
+    "DDoS": {
+      "f1_mean": 0.9986130479462785,
+      "f1_population_std": 8.823006041656956e-05,
+      "support": 19203.0,
+      "seed_f1": [
+        0.9986996098829649,
+        0.9984919396775871,
+        0.9986475942782835
+      ]
+    },
+    "DoS GoldenEye": {
+      "f1_mean": 0.9763037368836587,
+      "f1_population_std": 0.005441310699394226,
+      "support": 1544.0,
+      "seed_f1": [
+        0.9781299524564184,
+        0.968916797488226,
+        0.9818644607063315
+      ]
+    },
+    "DoS Hulk": {
+      "f1_mean": 0.9941634051664752,
+      "f1_population_std": 0.0009262584903493772,
+      "support": 33878.0,
+      "seed_f1": [
+        0.9933207087388617,
+        0.9954532746722385,
+        0.9937162320883252
+      ]
+    },
+    "DoS Slowhttptest": {
+      "f1_mean": 0.9580806398809366,
+      "f1_population_std": 0.02261762290240869,
+      "support": 825.0,
+      "seed_f1": [
+        0.9280453257790369,
+        0.9826243259436789,
+        0.963572267920094
+      ]
+    },
+    "DoS slowloris": {
+      "f1_mean": 0.9857714137938898,
+      "f1_population_std": 0.0004580985311911597,
+      "support": 870.0,
+      "seed_f1": [
+        0.9852104664391353,
+        0.9857712009106432,
+        0.9863325740318907
+      ]
+    },
+    "FTP-Patator": {
+      "f1_mean": 0.9772003140341431,
+      "f1_population_std": 0.03076020393670655,
+      "support": 1190.0,
+      "seed_f1": [
+        0.9336994899960769,
+        0.9987410826689047,
+        0.9991603694374476
+      ]
+    },
+    "Heartbleed": {
+      "f1_mean": 0.4444444444444444,
+      "f1_population_std": 0.15713484026367722,
+      "support": 1.0,
+      "seed_f1": [
+        0.6666666666666666,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    },
+    "Infiltration": {
+      "f1_mean": 0.8308080808080808,
+      "f1_population_std": 0.06497313298115456,
+      "support": 6.0,
+      "seed_f1": [
+        0.9090909090909091,
+        0.8333333333333334,
+        0.75
+      ]
+    },
+    "PortScan": {
+      "f1_mean": 0.9890579850617207,
+      "f1_population_std": 0.00830129910000736,
+      "support": 23683.0,
+      "seed_f1": [
+        0.9781247983480673,
+        0.9982281471481607,
+        0.9908210096889342
+      ]
+    },
+    "SSH-Patator": {
+      "f1_mean": 0.9614883249325505,
+      "f1_population_std": 0.002352757370024226,
+      "support": 882.0,
+      "seed_f1": [
+        0.963407973784817,
+        0.9581749049429658,
+        0.962882096069869
+      ]
+    },
+    "Web Attack - Brute Force": {
+      "f1_mean": 0.7302680518148006,
+      "f1_population_std": 0.0325815346248692,
+      "support": 226.0,
+      "seed_f1": [
+        0.6956521739130435,
+        0.7212389380530974,
+        0.7739130434782608
+      ]
+    },
+    "Web Attack - Sql Injection": {
+      "f1_mean": 0.6666666666666666,
+      "f1_population_std": 0.0,
+      "support": 3.0,
+      "seed_f1": [
+        0.6666666666666666,
+        0.6666666666666666,
+        0.6666666666666666
+      ]
+    },
+    "Web Attack - XSS": {
+      "f1_mean": 0.4108930540325992,
+      "f1_population_std": 0.005156846585662818,
+      "support": 98.0,
+      "seed_f1": [
+        0.4051724137931034,
+        0.41767068273092367,
+        0.4098360655737705
+      ]
+    }
+  },
+  "comparison_caveat": "SGD used the full training split; HGB used a class-capped 67,732-record sample. This is not a compute- or data-matched algorithm comparison.",
+  "rare_class_caveat": "Heartbleed, SQL Injection, and Infiltration have validation supports of 1, 3, and 6 respectively; their F1 estimates are highly uncertain."
+}

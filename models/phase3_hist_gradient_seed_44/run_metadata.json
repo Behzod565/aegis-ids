@@ -1,0 +1,33 @@
+{
+  "model": "HistGradientBoostingClassifier",
+  "training_split": "train",
+  "evaluation_split": "validation",
+  "test_split_accessed": false,
+  "training_records_for_preprocessing": 1976607,
+  "training_sample_records": 67732,
+  "sample_cap_per_class": 10000,
+  "validation_records": 423558,
+  "random_state": 44,
+  "class_weights": {
+    "BENIGN": 0.6719722216480877,
+    "DDoS": 0.6719722216480877,
+    "DoS Hulk": 0.6719722216480877,
+    "PortScan": 0.6719722216480877,
+    "DoS GoldenEye": 0.7916520263569521,
+    "FTP-Patator": 0.9014281619130371,
+    "SSH-Patator": 1.0456258094238748,
+    "DoS slowloris": 1.0551211951039838,
+    "DoS Slowhttptest": 1.0831219691084468,
+    "Bot": 1.8115157043997223,
+    "Web Attack - Brute Force": 2.0688313587997547,
+    "Web Attack - XSS": 3.1467982428631407,
+    "Infiltration": 10.0,
+    "Web Attack - Sql Injection": 10.0,
+    "Heartbleed": 10.0
+  },
+  "elapsed_training_seconds": 23.121449947357178,
+  "python_version": "3.14.10",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.3.3",
+  "scikit_learn_version": "1.9.0"
+}

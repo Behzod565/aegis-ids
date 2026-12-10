@@ -3,25 +3,34 @@
 
 AEGIS-IDS is a defensive, research-oriented platform for studying network intrusion detection using supervised learning, anomaly detection, explainable AI, uncertainty estimation, and distribution-shift analysis.
 
-> **Project status:** Foundation / planning stage. No real detection models or measured performance results are included yet.
+> **Project status:** Research phases 3–14 completed. The platform includes a frozen multiclass classifier, evaluation pipeline, robustness and calibration analyses, explainability experiments, and inference API.
 
 ## Research direction
 
 **An Explainable Hybrid Machine Learning Framework for Network Intrusion Detection Under Distribution Shift**
 
-The project will investigate whether combining supervised classification with anomaly detection provides measurable benefits over individual approaches, and how explanations, calibration, and drift monitoring affect the reliability of the system.
+The research investigates multiclass intrusion detection, feature dependence, robustness, explainability, probability calibration, and generalization beyond CIC-IDS2017.
 
-## Planned capabilities
+## Implemented capabilities
 
-- Reproducible network-dataset preprocessing
-- Supervised classification baselines
-- Unsupervised anomaly detection
-- Experimentally evaluated hybrid scoring
-- SHAP-based global and local explanations
-- Probability calibration and uncertainty analysis
-- Temporal and cross-dataset evaluation
-- FastAPI backend and React/TypeScript dashboard
-- Reproducible reports and experiment tracking
+- CIC-IDS2017 preprocessing, auditing, and group-aware data splitting
+- Supervised multiclass classification and baseline comparisons
+- Isolation Forest anomaly-detection experiment
+- Feature importance, association, and sensitivity analysis
+- Synthetic robustness and missing-feature experiments
+- Local prediction-sensitivity and classification-error analysis
+- Probability calibration and class-conditional reliability analysis
+- FastAPI inference API with input validation
+- React/TypeScript frontend
+- Automated backend tests and reproducible research reports
+
+## Planned research
+
+- Independent external-dataset evaluation
+- Temporal generalization analysis
+- Validated hybrid-model comparison
+- Operational drift monitoring
+- Further explanation and reliability research
 
 ## Safety and scope
 
@@ -106,9 +115,9 @@ Do not commit raw datasets or trained model artifacts. Record dataset provenance
 
 ## Current milestone
 
-**Milestone 0 — Project foundation:** repository scaffold, research outline, API health check, and frontend shell.
+**Completed:** Research phases 3–14. See `reports/phase14_research_synthesis.md` for consolidated findings.
 
-The next milestone is to review this foundation, then design and test the dataset-inspection and preprocessing pipeline before training models.
+**Next: Phase 15 — External Dataset Generalization.** Independent external validation has not yet been completed.
 
 ## Dataset provenance and attribution
 
@@ -148,3 +157,27 @@ preprocessing on separate copies.
 
 All preprocessing operations, dataset statistics, and evaluation
 decisions should be documented for reproducibility.
+
+
+## Final held-out evaluation
+
+Phase 9 was evaluated once on the held-out CIC-IDS2017 test split.
+
+| Metric | Result |
+|---|---:|
+| Records | 423,558 |
+| Classes | 15 |
+| Accuracy | 0.993755 |
+| Macro F1 | 0.854051 |
+| Weighted F1 | 0.993992 |
+
+Minority-class performance remains substantially weaker than overall accuracy suggests. See the Phase 9 and Phase 14 reports.
+
+The held-out test results must not be used for further tuning.
+
+## Research limitations
+
+- Experiments use CIC-IDS2017; external generalization remains untested.
+- Synthetic missingness does not establish real-world robustness.
+- Local feature ablation is prediction sensitivity, not causal attribution.
+- Aggregate calibration metrics can conceal class-specific overconfidence.

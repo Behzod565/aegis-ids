@@ -1,0 +1,21 @@
+{
+  "phase": 4,
+  "model": "IsolationForest",
+  "hybrid": "HistGradientBoosting attack prediction OR IsolationForest anomaly prediction",
+  "random_state": 42,
+  "training_data": "existing train split, BENIGN only",
+  "calibration_data": "independent BENIGN subset from existing train split",
+  "evaluation_data": "existing validation split",
+  "test_split_accessed": false,
+  "training_records_scanned": 1590653,
+  "detector_fit_records": 40000,
+  "calibration_records": 10000,
+  "validation_records": 423558,
+  "anomaly_quantile": 0.99,
+  "anomaly_threshold": 0.6480759422162282,
+  "training_seconds": 0.5947015285491943,
+  "python_version": "3.14.10",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.3.3",
+  "scikit_learn_version": "1.9.0"
+}

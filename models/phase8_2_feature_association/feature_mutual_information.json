@@ -1,0 +1,719 @@
+{
+  "records": 423558,
+  "classes": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "Heartbleed",
+    "Infiltration",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack - Brute Force",
+    "Web Attack - Sql Injection",
+    "Web Attack - XSS"
+  ],
+  "label_entropy_bits": 1.1027261887830027,
+  "binning_method": "Equal-frequency quantile discretization of each numeric feature on validation data.",
+  "destination_port_method": "Categorical encoding; not quantile-binned.",
+  "features": [
+    {
+      "feature": "Destination Port",
+      "method": "categorical",
+      "mutual_information_bits": 0.6292751079491367,
+      "normalized_by_label_entropy": 0.5706539976561371,
+      "unique_discretized_values": 29618,
+      "missing_records": 0,
+      "rank": 1
+    },
+    {
+      "feature": "Average Packet Size",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.46531143928945257,
+      "normalized_by_label_entropy": 0.4219646218822303,
+      "unique_discretized_values": 9,
+      "missing_records": 0,
+      "rank": 2
+    },
+    {
+      "feature": "Packet Length Mean",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.46325978087008185,
+      "normalized_by_label_entropy": 0.42010408892287887,
+      "unique_discretized_values": 9,
+      "missing_records": 0,
+      "rank": 3
+    },
+    {
+      "feature": "Packet Length Std",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.45710433546517115,
+      "normalized_by_label_entropy": 0.41452206369528904,
+      "unique_discretized_values": 8,
+      "missing_records": 0,
+      "rank": 4
+    },
+    {
+      "feature": "Packet Length Variance",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.4569097186999495,
+      "normalized_by_label_entropy": 0.4143455767602717,
+      "unique_discretized_values": 8,
+      "missing_records": 0,
+      "rank": 5
+    },
+    {
+      "feature": "Bwd Header Length",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.4524494452903981,
+      "normalized_by_label_entropy": 0.4103008071203361,
+      "unique_discretized_values": 9,
+      "missing_records": 0,
+      "rank": 6
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.4508429963781366,
+      "normalized_by_label_entropy": 0.40884400947772775,
+      "unique_discretized_values": 8,
+      "missing_records": 0,
+      "rank": 7
+    },
+    {
+      "feature": "Avg Bwd Segment Size",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.4508429963781366,
+      "normalized_by_label_entropy": 0.40884400947772775,
+      "unique_discretized_values": 8,
+      "missing_records": 0,
+      "rank": 8
+    },
+    {
+      "feature": "Max Packet Length",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.41513750072690386,
+      "normalized_by_label_entropy": 0.37646471531165904,
+      "unique_discretized_values": 8,
+      "missing_records": 0,
+      "rank": 9
+    },
+    {
+      "feature": "Bwd Packet Length Max",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.40782128573951865,
+      "normalized_by_label_entropy": 0.3698300538138129,
+      "unique_discretized_values": 8,
+      "missing_records": 0,
+      "rank": 10
+    },
+    {
+      "feature": "Init_Win_bytes_backward",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.40439267578034327,
+      "normalized_by_label_entropy": 0.36672084139639555,
+      "unique_discretized_values": 6,
+      "missing_records": 0,
+      "rank": 11
+    },
+    {
+      "feature": "Total Length of Bwd Packets",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.39724172271003283,
+      "normalized_by_label_entropy": 0.3602360465823698,
+      "unique_discretized_values": 8,
+      "missing_records": 0,
+      "rank": 12
+    },
+    {
+      "feature": "Subflow Bwd Bytes",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.39724172271003283,
+      "normalized_by_label_entropy": 0.3602360465823698,
+      "unique_discretized_values": 8,
+      "missing_records": 0,
+      "rank": 13
+    },
+    {
+      "feature": "Flow IAT Max",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.3832519525408122,
+      "normalized_by_label_entropy": 0.34754951540942275,
+      "unique_discretized_values": 10,
+      "missing_records": 0,
+      "rank": 14
+    },
+    {
+      "feature": "Fwd Packets/s",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.3828468863829473,
+      "normalized_by_label_entropy": 0.34718218382522237,
+      "unique_discretized_values": 10,
+      "missing_records": 0,
+      "rank": 15
+    },
+    {
+      "feature": "Flow Packets/s",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.37852259436534624,
+      "normalized_by_label_entropy": 0.3432607280172548,
+      "unique_discretized_values": 11,
+      "missing_records": 270,
+      "rank": 16
+    },
+    {
+      "feature": "Fwd Header Length",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.3757365613889081,
+      "normalized_by_label_entropy": 0.3407342323152593,
+      "unique_discretized_values": 8,
+      "missing_records": 0,
+      "rank": 17
+    },
+    {
+      "feature": "Total Length of Fwd Packets",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.3744976804111254,
+      "normalized_by_label_entropy": 0.33961076123931616,
+      "unique_discretized_values": 9,
+      "missing_records": 0,
+      "rank": 18
+    },
+    {
+      "feature": "Subflow Fwd Bytes",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.3744976804111254,
+      "normalized_by_label_entropy": 0.33961076123931616,
+      "unique_discretized_values": 9,
+      "missing_records": 0,
+      "rank": 19
+    },
+    {
+      "feature": "Fwd IAT Mean",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.37107289859210657,
+      "normalized_by_label_entropy": 0.33650502034565105,
+      "unique_discretized_values": 8,
+      "missing_records": 0,
+      "rank": 20
+    },
+    {
+      "feature": "Fwd IAT Max",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.3694957200635379,
+      "normalized_by_label_entropy": 0.3350747663582045,
+      "unique_discretized_values": 8,
+      "missing_records": 0,
+      "rank": 21
+    },
+    {
+      "feature": "Fwd Packet Length Max",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.3685243223326115,
+      "normalized_by_label_entropy": 0.3341938607074568,
+      "unique_discretized_values": 8,
+      "missing_records": 0,
+      "rank": 22
+    },
+    {
+      "feature": "Bwd Packet Length Std",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.3657229406532719,
+      "normalized_by_label_entropy": 0.33165344613506753,
+      "unique_discretized_values": 3,
+      "missing_records": 0,
+      "rank": 23
+    },
+    {
+      "feature": "Flow Bytes/s",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.3556817591999901,
+      "normalized_by_label_entropy": 0.3225476666991375,
+      "unique_discretized_values": 11,
+      "missing_records": 270,
+      "rank": 24
+    },
+    {
+      "feature": "Flow IAT Mean",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.34848440781077106,
+      "normalized_by_label_entropy": 0.31602079587442056,
+      "unique_discretized_values": 10,
+      "missing_records": 0,
+      "rank": 25
+    },
+    {
+      "feature": "Init_Win_bytes_forward",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.33335784350849346,
+      "normalized_by_label_entropy": 0.30230337041001615,
+      "unique_discretized_values": 7,
+      "missing_records": 0,
+      "rank": 26
+    },
+    {
+      "feature": "Flow IAT Std",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.3328917225122099,
+      "normalized_by_label_entropy": 0.30188067164669213,
+      "unique_discretized_values": 7,
+      "missing_records": 0,
+      "rank": 27
+    },
+    {
+      "feature": "Flow Duration",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.3196171316133373,
+      "normalized_by_label_entropy": 0.28984269609673013,
+      "unique_discretized_values": 10,
+      "missing_records": 0,
+      "rank": 28
+    },
+    {
+      "feature": "Fwd Packet Length Mean",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.30921383383748374,
+      "normalized_by_label_entropy": 0.28040853385257875,
+      "unique_discretized_values": 9,
+      "missing_records": 0,
+      "rank": 29
+    },
+    {
+      "feature": "Avg Fwd Segment Size",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.30921383383748374,
+      "normalized_by_label_entropy": 0.28040853385257875,
+      "unique_discretized_values": 9,
+      "missing_records": 0,
+      "rank": 30
+    },
+    {
+      "feature": "Fwd IAT Total",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.3057125989408387,
+      "normalized_by_label_entropy": 0.27723346198772253,
+      "unique_discretized_values": 8,
+      "missing_records": 0,
+      "rank": 31
+    },
+    {
+      "feature": "Bwd Packets/s",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.29442670404605487,
+      "normalized_by_label_entropy": 0.2669989223444415,
+      "unique_discretized_values": 9,
+      "missing_records": 0,
+      "rank": 32
+    },
+    {
+      "feature": "Total Backward Packets",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.2877521194761534,
+      "normalized_by_label_entropy": 0.26094611917553545,
+      "unique_discretized_values": 6,
+      "missing_records": 0,
+      "rank": 33
+    },
+    {
+      "feature": "Subflow Bwd Packets",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.2877521194761534,
+      "normalized_by_label_entropy": 0.26094611917553545,
+      "unique_discretized_values": 6,
+      "missing_records": 0,
+      "rank": 34
+    },
+    {
+      "feature": "min_seg_size_forward",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.27612498552620623,
+      "normalized_by_label_entropy": 0.2504021291368304,
+      "unique_discretized_values": 4,
+      "missing_records": 0,
+      "rank": 35
+    },
+    {
+      "feature": "Total Fwd Packets",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.27386028189538797,
+      "normalized_by_label_entropy": 0.24834839752706636,
+      "unique_discretized_values": 5,
+      "missing_records": 0,
+      "rank": 36
+    },
+    {
+      "feature": "Subflow Fwd Packets",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.27386028189538797,
+      "normalized_by_label_entropy": 0.24834839752706636,
+      "unique_discretized_values": 5,
+      "missing_records": 0,
+      "rank": 37
+    },
+    {
+      "feature": "Fwd IAT Std",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.23731774803707703,
+      "normalized_by_label_entropy": 0.2152100407617843,
+      "unique_discretized_values": 4,
+      "missing_records": 0,
+      "rank": 38
+    },
+    {
+      "feature": "Idle Min",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.20944272890588866,
+      "normalized_by_label_entropy": 0.18993176278604132,
+      "unique_discretized_values": 3,
+      "missing_records": 0,
+      "rank": 39
+    },
+    {
+      "feature": "Idle Max",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.20678228969751705,
+      "normalized_by_label_entropy": 0.1875191609675357,
+      "unique_discretized_values": 3,
+      "missing_records": 0,
+      "rank": 40
+    },
+    {
+      "feature": "Idle Mean",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.20474203306000566,
+      "normalized_by_label_entropy": 0.18566896763916008,
+      "unique_discretized_values": 3,
+      "missing_records": 0,
+      "rank": 41
+    },
+    {
+      "feature": "Fwd Packet Length Std",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.19846072372358145,
+      "normalized_by_label_entropy": 0.17997280353213327,
+      "unique_discretized_values": 4,
+      "missing_records": 0,
+      "rank": 42
+    },
+    {
+      "feature": "Fwd IAT Min",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.19802052064205206,
+      "normalized_by_label_entropy": 0.1795736082595378,
+      "unique_discretized_values": 9,
+      "missing_records": 0,
+      "rank": 43
+    },
+    {
+      "feature": "Min Packet Length",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.1951002685596148,
+      "normalized_by_label_entropy": 0.1769253968430119,
+      "unique_discretized_values": 6,
+      "missing_records": 0,
+      "rank": 44
+    },
+    {
+      "feature": "Fwd Packet Length Min",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.18534781018111618,
+      "normalized_by_label_entropy": 0.1680814440306989,
+      "unique_discretized_values": 6,
+      "missing_records": 0,
+      "rank": 45
+    },
+    {
+      "feature": "Bwd IAT Mean",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.18071361180580087,
+      "normalized_by_label_entropy": 0.1638789516781506,
+      "unique_discretized_values": 6,
+      "missing_records": 0,
+      "rank": 46
+    },
+    {
+      "feature": "Flow IAT Min",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.17981052906534695,
+      "normalized_by_label_entropy": 0.1630599970277214,
+      "unique_discretized_values": 9,
+      "missing_records": 0,
+      "rank": 47
+    },
+    {
+      "feature": "Bwd IAT Total",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.1792891685583102,
+      "normalized_by_label_entropy": 0.16258720467696372,
+      "unique_discretized_values": 6,
+      "missing_records": 0,
+      "rank": 48
+    },
+    {
+      "feature": "Bwd IAT Max",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.17458624825583882,
+      "normalized_by_label_entropy": 0.1583223922962388,
+      "unique_discretized_values": 6,
+      "missing_records": 0,
+      "rank": 49
+    },
+    {
+      "feature": "act_data_pkt_fwd",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.17149695527800615,
+      "normalized_by_label_entropy": 0.15552088725422822,
+      "unique_discretized_values": 5,
+      "missing_records": 0,
+      "rank": 50
+    },
+    {
+      "feature": "Active Min",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.16207975861517923,
+      "normalized_by_label_entropy": 0.14698096432628907,
+      "unique_discretized_values": 3,
+      "missing_records": 0,
+      "rank": 51
+    },
+    {
+      "feature": "Bwd IAT Std",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.1614942430106014,
+      "normalized_by_label_entropy": 0.1464499933467896,
+      "unique_discretized_values": 4,
+      "missing_records": 0,
+      "rank": 52
+    },
+    {
+      "feature": "Active Max",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.16126949113014538,
+      "normalized_by_label_entropy": 0.14624617858049294,
+      "unique_discretized_values": 3,
+      "missing_records": 0,
+      "rank": 53
+    },
+    {
+      "feature": "Active Mean",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.16086722681064555,
+      "normalized_by_label_entropy": 0.14588138782500742,
+      "unique_discretized_values": 3,
+      "missing_records": 0,
+      "rank": 54
+    },
+    {
+      "feature": "Bwd IAT Min",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.15001831926547682,
+      "normalized_by_label_entropy": 0.13604312728896095,
+      "unique_discretized_values": 6,
+      "missing_records": 0,
+      "rank": 55
+    },
+    {
+      "feature": "Bwd Packet Length Min",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.14538830006826997,
+      "normalized_by_label_entropy": 0.13184442479662542,
+      "unique_discretized_values": 5,
+      "missing_records": 0,
+      "rank": 56
+    },
+    {
+      "feature": "Down/Up Ratio",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.015387538277610498,
+      "normalized_by_label_entropy": 0.013954087999481165,
+      "unique_discretized_values": 2,
+      "missing_records": 0,
+      "rank": 57
+    },
+    {
+      "feature": "Fwd PSH Flags",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 58
+    },
+    {
+      "feature": "Bwd PSH Flags",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 59
+    },
+    {
+      "feature": "Fwd URG Flags",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 60
+    },
+    {
+      "feature": "Bwd URG Flags",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 61
+    },
+    {
+      "feature": "FIN Flag Count",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 62
+    },
+    {
+      "feature": "SYN Flag Count",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 63
+    },
+    {
+      "feature": "RST Flag Count",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 64
+    },
+    {
+      "feature": "PSH Flag Count",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 65
+    },
+    {
+      "feature": "ACK Flag Count",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 66
+    },
+    {
+      "feature": "URG Flag Count",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 67
+    },
+    {
+      "feature": "CWE Flag Count",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 68
+    },
+    {
+      "feature": "ECE Flag Count",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 69
+    },
+    {
+      "feature": "Fwd Avg Bytes/Bulk",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 70
+    },
+    {
+      "feature": "Fwd Avg Packets/Bulk",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 71
+    },
+    {
+      "feature": "Fwd Avg Bulk Rate",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 72
+    },
+    {
+      "feature": "Bwd Avg Bytes/Bulk",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 73
+    },
+    {
+      "feature": "Bwd Avg Packets/Bulk",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 74
+    },
+    {
+      "feature": "Bwd Avg Bulk Rate",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 75
+    },
+    {
+      "feature": "Active Std",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 76
+    },
+    {
+      "feature": "Idle Std",
+      "method": "quantile_discretization_10_bins",
+      "mutual_information_bits": 0.0,
+      "normalized_by_label_entropy": 0.0,
+      "unique_discretized_values": 1,
+      "missing_records": 0,
+      "rank": 77
+    }
+  ],
+  "caution": "These are descriptive validation-set associations. Quantile binning is fitted on validation values for descriptive analysis, not model training. MI values can be affected by feature cardinality, binning, class imbalance, and finite-sample bias."
+}

@@ -1,0 +1,13 @@
+{
+  "sample_size": 100000,
+  "permutations": 199,
+  "random_state": 42,
+  "observed_mutual_information_bits": 0.6326861332940802,
+  "null_mean_bits": 0.17194005879792704,
+  "null_std_bits": 0.001806215318571522,
+  "observed_minus_null_mean_bits": 0.4607460744961531,
+  "empirical_p_value": 0.005,
+  "null_95th_percentile_bits": 0.17501548538515224,
+  "null_99th_percentile_bits": 0.17656454253504858,
+  "interpretation": "The permutation test measures association beyond the shuffled-label null on this sample. It does not establish causation or eliminate dataset bias."
+}
