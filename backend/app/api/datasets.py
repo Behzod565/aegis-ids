@@ -22,11 +22,6 @@ def get_dataset_summary():
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         report = json.loads(split_path.read_text(encoding="utf-8"))
 
-        csv_path = project_root / "data/processed/cic-ids2017" / manifest["files"][0]["file"]
-
-        with csv_path.open("r", encoding="utf-8-sig", newline="") as file:
-            columns = next(csv.reader(file))
-
         classes = {
             label
             for item in manifest["files"]
@@ -39,7 +34,7 @@ def get_dataset_summary():
             "dataset": manifest["dataset"],
             "total_records": manifest["total_rows_after"],
             "processed_files": len(manifest["files"]),
-            "feature_count": len(columns) - 1,
+            "feature_count": manifest["feature_count"],
             "class_count": len(classes),
             "attack_class_count": len(classes - {"BENIGN"}),
             "classes": sorted(classes),

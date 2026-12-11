@@ -4,9 +4,9 @@
     "chunk_size": 100000,
     "duplicate_column_removed": "Fwd Header Length",
     "label_mappings": {
-      "Web Attack � Brute Force": "Web Attack - Brute Force",
-      "Web Attack � Sql Injection": "Web Attack - Sql Injection",
-      "Web Attack � XSS": "Web Attack - XSS"
+      "Web Attack \ufffd Brute Force": "Web Attack - Brute Force",
+      "Web Attack \ufffd Sql Injection": "Web Attack - Sql Injection",
+      "Web Attack \ufffd XSS": "Web Attack - XSS"
     },
     "rows_without_labels": "removed",
     "raw_data_modified": false
@@ -87,9 +87,9 @@
       "duplicate_column_removed": "Fwd Header Length",
       "original_labels": {
         "BENIGN": 168186,
-        "Web Attack � Brute Force": 1507,
-        "Web Attack � XSS": 652,
-        "Web Attack � Sql Injection": 21
+        "Web Attack \ufffd Brute Force": 1507,
+        "Web Attack \ufffd XSS": 652,
+        "Web Attack \ufffd Sql Injection": 21
       },
       "normalized_labels": {
         "BENIGN": 168186,
@@ -138,5 +138,6 @@
     }
   ],
   "total_rows_before": 2830743,
-  "total_rows_after": 2830743
+  "total_rows_after": 2830743,
+  "feature_count": 77
 }

@@ -75,7 +75,7 @@ No model retraining or threshold adjustment was performed.`;
 
 function App() {
   const [page, setPage] = useState<Page>("Dashboard");
-  const [api, setApi] = useState("http://127.0.0.1:8000");
+  const [api, setApi] = useState(import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000");
   const [apiStatus, setApiStatus] = useState<"checking" | "online" | "offline">("checking");
   const [dataset, setDataset] = useState<Dataset | null>(null);
   const [model, setModel] = useState<ModelInfo | null>(null);
