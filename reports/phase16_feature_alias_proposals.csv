@@ -1,0 +1,78 @@
+model_position,model_feature,candidate_external_feature,matched_external_feature,name_match,mapping_basis,semantic_equivalence,proposed_alias,alias_audit_status
+0,Destination Port,Dst Port,Dst Port,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+1,Flow Duration,Flow Duration,Flow Duration,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+2,Total Fwd Packets,Tot Fwd Pkts,Tot Fwd Pkts,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+3,Total Backward Packets,Tot Bwd Pkts,Tot Bwd Pkts,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+4,Total Length of Fwd Packets,TotLen Fwd Pkts,TotLen Fwd Pkts,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+5,Total Length of Bwd Packets,TotLen Bwd Pkts,TotLen Bwd Pkts,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+6,Fwd Packet Length Max,Fwd Pkt Len Max,Fwd Pkt Len Max,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+7,Fwd Packet Length Min,Fwd Pkt Len Min,Fwd Pkt Len Min,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+8,Fwd Packet Length Mean,Fwd Pkt Len Mean,Fwd Pkt Len Mean,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+9,Fwd Packet Length Std,Fwd Pkt Len Std,Fwd Pkt Len Std,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+10,Bwd Packet Length Max,Bwd Pkt Len Max,Bwd Pkt Len Max,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+11,Bwd Packet Length Min,Bwd Pkt Len Min,Bwd Pkt Len Min,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+12,Bwd Packet Length Mean,Bwd Pkt Len Mean,Bwd Pkt Len Mean,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+13,Bwd Packet Length Std,Bwd Pkt Len Std,Bwd Pkt Len Std,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+14,Flow Bytes/s,Flow Byts/s,Flow Byts/s,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+15,Flow Packets/s,Flow Pkts/s,Flow Pkts/s,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+16,Flow IAT Mean,Flow IAT Mean,Flow IAT Mean,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+17,Flow IAT Std,Flow IAT Std,Flow IAT Std,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+18,Flow IAT Max,Flow IAT Max,Flow IAT Max,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+19,Flow IAT Min,Flow IAT Min,Flow IAT Min,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+20,Fwd IAT Total,Fwd IAT Tot,Fwd IAT Tot,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+21,Fwd IAT Mean,Fwd IAT Mean,Fwd IAT Mean,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+22,Fwd IAT Std,Fwd IAT Std,Fwd IAT Std,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+23,Fwd IAT Max,Fwd IAT Max,Fwd IAT Max,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+24,Fwd IAT Min,Fwd IAT Min,Fwd IAT Min,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+25,Bwd IAT Total,Bwd IAT Tot,Bwd IAT Tot,True,explicit alias,NOT VERIFIED,,NO NEW ALIAS
+26,Bwd IAT Mean,Bwd IAT Mean,Bwd IAT Mean,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+27,Bwd IAT Std,Bwd IAT Std,Bwd IAT Std,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+28,Bwd IAT Max,Bwd IAT Max,Bwd IAT Max,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+29,Bwd IAT Min,Bwd IAT Min,Bwd IAT Min,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+30,Fwd PSH Flags,Fwd PSH Flags,Fwd PSH Flags,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+31,Bwd PSH Flags,Bwd PSH Flags,Bwd PSH Flags,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+32,Fwd URG Flags,Fwd URG Flags,Fwd URG Flags,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+33,Bwd URG Flags,Bwd URG Flags,Bwd URG Flags,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+34,Fwd Header Length,Fwd Header Length,,False,unmatched,NOT VERIFIED,Fwd Header Len,PROPOSED — VERIFY AGAINST CSV
+35,Bwd Header Length,Bwd Header Length,,False,unmatched,NOT VERIFIED,Bwd Header Len,PROPOSED — VERIFY AGAINST CSV
+36,Fwd Packets/s,Fwd Packets/s,,False,unmatched,NOT VERIFIED,Fwd Pkts/s,PROPOSED — VERIFY AGAINST CSV
+37,Bwd Packets/s,Bwd Packets/s,,False,unmatched,NOT VERIFIED,Bwd Pkts/s,PROPOSED — VERIFY AGAINST CSV
+38,Min Packet Length,Min Packet Length,,False,unmatched,NOT VERIFIED,Pkt Len Min,PROPOSED — VERIFY AGAINST CSV
+39,Max Packet Length,Max Packet Length,,False,unmatched,NOT VERIFIED,Pkt Len Max,PROPOSED — VERIFY AGAINST CSV
+40,Packet Length Mean,Packet Length Mean,,False,unmatched,NOT VERIFIED,Pkt Len Mean,PROPOSED — VERIFY AGAINST CSV
+41,Packet Length Std,Packet Length Std,,False,unmatched,NOT VERIFIED,Pkt Len Std,PROPOSED — VERIFY AGAINST CSV
+42,Packet Length Variance,Packet Length Variance,,False,unmatched,NOT VERIFIED,Pkt Len Var,PROPOSED — VERIFY AGAINST CSV
+43,FIN Flag Count,FIN Flag Count,,False,unmatched,NOT VERIFIED,FIN Flag Cnt,PROPOSED — VERIFY AGAINST CSV
+44,SYN Flag Count,SYN Flag Count,,False,unmatched,NOT VERIFIED,SYN Flag Cnt,PROPOSED — VERIFY AGAINST CSV
+45,RST Flag Count,RST Flag Count,,False,unmatched,NOT VERIFIED,RST Flag Cnt,PROPOSED — VERIFY AGAINST CSV
+46,PSH Flag Count,PSH Flag Count,,False,unmatched,NOT VERIFIED,PSH Flag Cnt,PROPOSED — VERIFY AGAINST CSV
+47,ACK Flag Count,ACK Flag Count,,False,unmatched,NOT VERIFIED,ACK Flag Cnt,PROPOSED — VERIFY AGAINST CSV
+48,URG Flag Count,URG Flag Count,,False,unmatched,NOT VERIFIED,URG Flag Cnt,PROPOSED — VERIFY AGAINST CSV
+49,CWE Flag Count,CWE Flag Count,CWE Flag Count,True,identical name,NOT VERIFIED,CWE Flag Cnt,PROPOSED — VERIFY AGAINST CSV
+50,ECE Flag Count,ECE Flag Count,,False,unmatched,NOT VERIFIED,ECE Flag Cnt,PROPOSED — VERIFY AGAINST CSV
+51,Down/Up Ratio,Down/Up Ratio,Down/Up Ratio,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+52,Average Packet Size,Average Packet Size,,False,unmatched,NOT VERIFIED,Pkt Size Avg,PROPOSED — VERIFY AGAINST CSV
+53,Avg Fwd Segment Size,Avg Fwd Segment Size,,False,unmatched,NOT VERIFIED,Fwd Seg Size Avg,PROPOSED — VERIFY AGAINST CSV
+54,Avg Bwd Segment Size,Avg Bwd Segment Size,,False,unmatched,NOT VERIFIED,Bwd Seg Size Avg,PROPOSED — VERIFY AGAINST CSV
+55,Fwd Avg Bytes/Bulk,Fwd Avg Bytes/Bulk,,False,unmatched,NOT VERIFIED,Fwd Byts/b Avg,PROPOSED — VERIFY AGAINST CSV
+56,Fwd Avg Packets/Bulk,Fwd Avg Packets/Bulk,,False,unmatched,NOT VERIFIED,Fwd Pkts/b Avg,PROPOSED — VERIFY AGAINST CSV
+57,Fwd Avg Bulk Rate,Fwd Avg Bulk Rate,,False,unmatched,NOT VERIFIED,Fwd Blk Rate Avg,PROPOSED — VERIFY AGAINST CSV
+58,Bwd Avg Bytes/Bulk,Bwd Avg Bytes/Bulk,,False,unmatched,NOT VERIFIED,Bwd Byts/b Avg,PROPOSED — VERIFY AGAINST CSV
+59,Bwd Avg Packets/Bulk,Bwd Avg Packets/Bulk,,False,unmatched,NOT VERIFIED,Bwd Pkts/b Avg,PROPOSED — VERIFY AGAINST CSV
+60,Bwd Avg Bulk Rate,Bwd Avg Bulk Rate,,False,unmatched,NOT VERIFIED,Bwd Blk Rate Avg,PROPOSED — VERIFY AGAINST CSV
+61,Subflow Fwd Packets,Subflow Fwd Packets,,False,unmatched,NOT VERIFIED,Subflow Fwd Pkts,PROPOSED — VERIFY AGAINST CSV
+62,Subflow Fwd Bytes,Subflow Fwd Bytes,,False,unmatched,NOT VERIFIED,Subflow Fwd Byts,PROPOSED — VERIFY AGAINST CSV
+63,Subflow Bwd Packets,Subflow Bwd Packets,,False,unmatched,NOT VERIFIED,Subflow Bwd Pkts,PROPOSED — VERIFY AGAINST CSV
+64,Subflow Bwd Bytes,Subflow Bwd Bytes,,False,unmatched,NOT VERIFIED,Subflow Bwd Byts,PROPOSED — VERIFY AGAINST CSV
+65,Init_Win_bytes_forward,Init_Win_bytes_forward,,False,unmatched,NOT VERIFIED,Init Fwd Win Byts,PROPOSED — VERIFY AGAINST CSV
+66,Init_Win_bytes_backward,Init_Win_bytes_backward,,False,unmatched,NOT VERIFIED,Init Bwd Win Byts,PROPOSED — VERIFY AGAINST CSV
+67,act_data_pkt_fwd,act_data_pkt_fwd,,False,unmatched,NOT VERIFIED,Act Data Pkts,PROPOSED — VERIFY AGAINST CSV
+68,min_seg_size_forward,min_seg_size_forward,,False,unmatched,NOT VERIFIED,Min Seg Size Forward,PROPOSED — VERIFY AGAINST CSV
+69,Active Mean,Active Mean,Active Mean,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+70,Active Std,Active Std,Active Std,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+71,Active Max,Active Max,Active Max,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+72,Active Min,Active Min,Active Min,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+73,Idle Mean,Idle Mean,Idle Mean,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+74,Idle Std,Idle Std,Idle Std,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+75,Idle Max,Idle Max,Idle Max,True,identical name,NOT VERIFIED,,NO NEW ALIAS
+76,Idle Min,Idle Min,Idle Min,True,identical name,NOT VERIFIED,,NO NEW ALIAS

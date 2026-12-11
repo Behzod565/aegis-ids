@@ -26,7 +26,7 @@ The research investigates multiclass intrusion detection, feature dependence, ro
 
 ## Planned research
 
-- Independent external-dataset evaluation
+- Further independent external-dataset evaluation
 - Temporal generalization analysis
 - Validated hybrid-model comparison
 - Operational drift monitoring
@@ -117,7 +117,7 @@ Do not commit raw datasets or trained model artifacts. Record dataset provenance
 
 **Completed:** Research phases 3–14. See `reports/phase14_research_synthesis.md` for consolidated findings.
 
-**Next: Phase 15 — External Dataset Generalization.** Independent external validation has not yet been completed.
+**Phase 15 completed:** one-sample external evaluation on CSE-CIC-IDS2018 is documented in `reports/phase15_external_generalization_report.md`. Results are limited to that sample.
 
 ## Dataset provenance and attribution
 

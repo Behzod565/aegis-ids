@@ -1,0 +1,221 @@
+{
+  "dataset": "CIC-IDS2017",
+  "random_state": 42,
+  "method": "Deterministic stratified grouped split",
+  "target_proportions": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "audit": {
+    "total_records": 2830743,
+    "unique_feature_groups": 2521664,
+    "conflicting_groups": 698,
+    "conflicting_records": 7020
+  },
+  "splits": {
+    "train": {
+      "records": 1976607,
+      "groups": 1757945,
+      "classes": {
+        "BENIGN": {
+          "records": 1590653,
+          "groups": 1469289
+        },
+        "Bot": {
+          "records": 1376,
+          "groups": 1367
+        },
+        "DDoS": {
+          "records": 89615,
+          "groups": 89609
+        },
+        "DoS GoldenEye": {
+          "records": 7205,
+          "groups": 7200
+        },
+        "DoS Hulk": {
+          "records": 158094,
+          "groups": 112126
+        },
+        "DoS Slowhttptest": {
+          "records": 3849,
+          "groups": 3729
+        },
+        "DoS slowloris": {
+          "records": 4056,
+          "groups": 3764
+        },
+        "FTP-Patator": {
+          "records": 5557,
+          "groups": 3892
+        },
+        "Heartbleed": {
+          "records": 8,
+          "groups": 8
+        },
+        "Infiltration": {
+          "records": 25,
+          "groups": 25
+        },
+        "PortScan": {
+          "records": 110513,
+          "groups": 63217
+        },
+        "SSH-Patator": {
+          "records": 4130,
+          "groups": 2218
+        },
+        "Web Attack - Brute Force": {
+          "records": 1055,
+          "groups": 1030
+        },
+        "Web Attack - Sql Injection": {
+          "records": 15,
+          "groups": 15
+        },
+        "Web Attack - XSS": {
+          "records": 456,
+          "groups": 456
+        }
+      }
+    },
+    "validation": {
+      "records": 423558,
+      "groups": 386232,
+      "classes": {
+        "BENIGN": {
+          "records": 340854,
+          "groups": 316928
+        },
+        "Bot": {
+          "records": 295,
+          "groups": 291
+        },
+        "DDoS": {
+          "records": 19203,
+          "groups": 19202
+        },
+        "DoS GoldenEye": {
+          "records": 1544,
+          "groups": 1542
+        },
+        "DoS Hulk": {
+          "records": 33878,
+          "groups": 31338
+        },
+        "DoS Slowhttptest": {
+          "records": 825,
+          "groups": 789
+        },
+        "DoS slowloris": {
+          "records": 870,
+          "groups": 826
+        },
+        "FTP-Patator": {
+          "records": 1190,
+          "groups": 984
+        },
+        "Heartbleed": {
+          "records": 1,
+          "groups": 1
+        },
+        "Infiltration": {
+          "records": 6,
+          "groups": 6
+        },
+        "PortScan": {
+          "records": 23683,
+          "groups": 13474
+        },
+        "SSH-Patator": {
+          "records": 882,
+          "groups": 528
+        },
+        "Web Attack - Brute Force": {
+          "records": 226,
+          "groups": 222
+        },
+        "Web Attack - Sql Injection": {
+          "records": 3,
+          "groups": 3
+        },
+        "Web Attack - XSS": {
+          "records": 98,
+          "groups": 98
+        }
+      }
+    },
+    "test": {
+      "records": 423558,
+      "groups": 376789,
+      "classes": {
+        "BENIGN": {
+          "records": 340854,
+          "groups": 309569
+        },
+        "Bot": {
+          "records": 295,
+          "groups": 295
+        },
+        "DDoS": {
+          "records": 19203,
+          "groups": 19202
+        },
+        "DoS GoldenEye": {
+          "records": 1544,
+          "groups": 1544
+        },
+        "DoS Hulk": {
+          "records": 33877,
+          "groups": 29255
+        },
+        "DoS Slowhttptest": {
+          "records": 825,
+          "groups": 710
+        },
+        "DoS slowloris": {
+          "records": 869,
+          "groups": 794
+        },
+        "FTP-Patator": {
+          "records": 1191,
+          "groups": 1057
+        },
+        "Heartbleed": {
+          "records": 2,
+          "groups": 2
+        },
+        "Infiltration": {
+          "records": 5,
+          "groups": 5
+        },
+        "PortScan": {
+          "records": 23681,
+          "groups": 13564
+        },
+        "SSH-Patator": {
+          "records": 885,
+          "groups": 473
+        },
+        "Web Attack - Brute Force": {
+          "records": 226,
+          "groups": 218
+        },
+        "Web Attack - Sql Injection": {
+          "records": 3,
+          "groups": 3
+        },
+        "Web Attack - XSS": {
+          "records": 98,
+          "groups": 98
+        }
+      }
+    },
+    "integrity": {
+      "unassigned_groups": 0,
+      "conflicting_groups_excluded": 698
+    }
+  },
+  "assignments_file": "data/processed/splits/assignments.csv"
+}

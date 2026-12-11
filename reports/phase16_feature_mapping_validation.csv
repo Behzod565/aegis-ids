@@ -1,0 +1,78 @@
+model_position,model_feature,candidate_external_feature,matched_external_feature,name_match,mapping_basis,semantic_equivalence
+0,Destination Port,Dst Port,Dst Port,True,explicit alias,NOT VERIFIED
+1,Flow Duration,Flow Duration,Flow Duration,True,identical name,NOT VERIFIED
+2,Total Fwd Packets,Tot Fwd Pkts,Tot Fwd Pkts,True,explicit alias,NOT VERIFIED
+3,Total Backward Packets,Tot Bwd Pkts,Tot Bwd Pkts,True,explicit alias,NOT VERIFIED
+4,Total Length of Fwd Packets,TotLen Fwd Pkts,TotLen Fwd Pkts,True,explicit alias,NOT VERIFIED
+5,Total Length of Bwd Packets,TotLen Bwd Pkts,TotLen Bwd Pkts,True,explicit alias,NOT VERIFIED
+6,Fwd Packet Length Max,Fwd Pkt Len Max,Fwd Pkt Len Max,True,explicit alias,NOT VERIFIED
+7,Fwd Packet Length Min,Fwd Pkt Len Min,Fwd Pkt Len Min,True,explicit alias,NOT VERIFIED
+8,Fwd Packet Length Mean,Fwd Pkt Len Mean,Fwd Pkt Len Mean,True,explicit alias,NOT VERIFIED
+9,Fwd Packet Length Std,Fwd Pkt Len Std,Fwd Pkt Len Std,True,explicit alias,NOT VERIFIED
+10,Bwd Packet Length Max,Bwd Pkt Len Max,Bwd Pkt Len Max,True,explicit alias,NOT VERIFIED
+11,Bwd Packet Length Min,Bwd Pkt Len Min,Bwd Pkt Len Min,True,explicit alias,NOT VERIFIED
+12,Bwd Packet Length Mean,Bwd Pkt Len Mean,Bwd Pkt Len Mean,True,explicit alias,NOT VERIFIED
+13,Bwd Packet Length Std,Bwd Pkt Len Std,Bwd Pkt Len Std,True,explicit alias,NOT VERIFIED
+14,Flow Bytes/s,Flow Byts/s,Flow Byts/s,True,explicit alias,NOT VERIFIED
+15,Flow Packets/s,Flow Pkts/s,Flow Pkts/s,True,explicit alias,NOT VERIFIED
+16,Flow IAT Mean,Flow IAT Mean,Flow IAT Mean,True,identical name,NOT VERIFIED
+17,Flow IAT Std,Flow IAT Std,Flow IAT Std,True,identical name,NOT VERIFIED
+18,Flow IAT Max,Flow IAT Max,Flow IAT Max,True,identical name,NOT VERIFIED
+19,Flow IAT Min,Flow IAT Min,Flow IAT Min,True,identical name,NOT VERIFIED
+20,Fwd IAT Total,Fwd IAT Tot,Fwd IAT Tot,True,explicit alias,NOT VERIFIED
+21,Fwd IAT Mean,Fwd IAT Mean,Fwd IAT Mean,True,identical name,NOT VERIFIED
+22,Fwd IAT Std,Fwd IAT Std,Fwd IAT Std,True,identical name,NOT VERIFIED
+23,Fwd IAT Max,Fwd IAT Max,Fwd IAT Max,True,identical name,NOT VERIFIED
+24,Fwd IAT Min,Fwd IAT Min,Fwd IAT Min,True,identical name,NOT VERIFIED
+25,Bwd IAT Total,Bwd IAT Tot,Bwd IAT Tot,True,explicit alias,NOT VERIFIED
+26,Bwd IAT Mean,Bwd IAT Mean,Bwd IAT Mean,True,identical name,NOT VERIFIED
+27,Bwd IAT Std,Bwd IAT Std,Bwd IAT Std,True,identical name,NOT VERIFIED
+28,Bwd IAT Max,Bwd IAT Max,Bwd IAT Max,True,identical name,NOT VERIFIED
+29,Bwd IAT Min,Bwd IAT Min,Bwd IAT Min,True,identical name,NOT VERIFIED
+30,Fwd PSH Flags,Fwd PSH Flags,Fwd PSH Flags,True,identical name,NOT VERIFIED
+31,Bwd PSH Flags,Bwd PSH Flags,Bwd PSH Flags,True,identical name,NOT VERIFIED
+32,Fwd URG Flags,Fwd URG Flags,Fwd URG Flags,True,identical name,NOT VERIFIED
+33,Bwd URG Flags,Bwd URG Flags,Bwd URG Flags,True,identical name,NOT VERIFIED
+34,Fwd Header Length,Fwd Header Length,,False,unmatched,NOT VERIFIED
+35,Bwd Header Length,Bwd Header Length,,False,unmatched,NOT VERIFIED
+36,Fwd Packets/s,Fwd Packets/s,,False,unmatched,NOT VERIFIED
+37,Bwd Packets/s,Bwd Packets/s,,False,unmatched,NOT VERIFIED
+38,Min Packet Length,Min Packet Length,,False,unmatched,NOT VERIFIED
+39,Max Packet Length,Max Packet Length,,False,unmatched,NOT VERIFIED
+40,Packet Length Mean,Packet Length Mean,,False,unmatched,NOT VERIFIED
+41,Packet Length Std,Packet Length Std,,False,unmatched,NOT VERIFIED
+42,Packet Length Variance,Packet Length Variance,,False,unmatched,NOT VERIFIED
+43,FIN Flag Count,FIN Flag Count,,False,unmatched,NOT VERIFIED
+44,SYN Flag Count,SYN Flag Count,,False,unmatched,NOT VERIFIED
+45,RST Flag Count,RST Flag Count,,False,unmatched,NOT VERIFIED
+46,PSH Flag Count,PSH Flag Count,,False,unmatched,NOT VERIFIED
+47,ACK Flag Count,ACK Flag Count,,False,unmatched,NOT VERIFIED
+48,URG Flag Count,URG Flag Count,,False,unmatched,NOT VERIFIED
+49,CWE Flag Count,CWE Flag Count,CWE Flag Count,True,identical name,NOT VERIFIED
+50,ECE Flag Count,ECE Flag Count,,False,unmatched,NOT VERIFIED
+51,Down/Up Ratio,Down/Up Ratio,Down/Up Ratio,True,identical name,NOT VERIFIED
+52,Average Packet Size,Average Packet Size,,False,unmatched,NOT VERIFIED
+53,Avg Fwd Segment Size,Avg Fwd Segment Size,,False,unmatched,NOT VERIFIED
+54,Avg Bwd Segment Size,Avg Bwd Segment Size,,False,unmatched,NOT VERIFIED
+55,Fwd Avg Bytes/Bulk,Fwd Avg Bytes/Bulk,,False,unmatched,NOT VERIFIED
+56,Fwd Avg Packets/Bulk,Fwd Avg Packets/Bulk,,False,unmatched,NOT VERIFIED
+57,Fwd Avg Bulk Rate,Fwd Avg Bulk Rate,,False,unmatched,NOT VERIFIED
+58,Bwd Avg Bytes/Bulk,Bwd Avg Bytes/Bulk,,False,unmatched,NOT VERIFIED
+59,Bwd Avg Packets/Bulk,Bwd Avg Packets/Bulk,,False,unmatched,NOT VERIFIED
+60,Bwd Avg Bulk Rate,Bwd Avg Bulk Rate,,False,unmatched,NOT VERIFIED
+61,Subflow Fwd Packets,Subflow Fwd Packets,,False,unmatched,NOT VERIFIED
+62,Subflow Fwd Bytes,Subflow Fwd Bytes,,False,unmatched,NOT VERIFIED
+63,Subflow Bwd Packets,Subflow Bwd Packets,,False,unmatched,NOT VERIFIED
+64,Subflow Bwd Bytes,Subflow Bwd Bytes,,False,unmatched,NOT VERIFIED
+65,Init_Win_bytes_forward,Init_Win_bytes_forward,,False,unmatched,NOT VERIFIED
+66,Init_Win_bytes_backward,Init_Win_bytes_backward,,False,unmatched,NOT VERIFIED
+67,act_data_pkt_fwd,act_data_pkt_fwd,,False,unmatched,NOT VERIFIED
+68,min_seg_size_forward,min_seg_size_forward,,False,unmatched,NOT VERIFIED
+69,Active Mean,Active Mean,Active Mean,True,identical name,NOT VERIFIED
+70,Active Std,Active Std,Active Std,True,identical name,NOT VERIFIED
+71,Active Max,Active Max,Active Max,True,identical name,NOT VERIFIED
+72,Active Min,Active Min,Active Min,True,identical name,NOT VERIFIED
+73,Idle Mean,Idle Mean,Idle Mean,True,identical name,NOT VERIFIED
+74,Idle Std,Idle Std,Idle Std,True,identical name,NOT VERIFIED
+75,Idle Max,Idle Max,Idle Max,True,identical name,NOT VERIFIED
+76,Idle Min,Idle Min,Idle Min,True,identical name,NOT VERIFIED

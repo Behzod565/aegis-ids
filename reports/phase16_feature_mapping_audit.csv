@@ -1,0 +1,78 @@
+model_position,model_feature,external_position,external_feature,name_identical,positional_mapping_only
+0,Destination Port,0,Dst Port,False,True
+1,Flow Duration,1,Flow Duration,True,False
+2,Total Fwd Packets,2,Tot Fwd Pkts,False,True
+3,Total Backward Packets,3,Tot Bwd Pkts,False,True
+4,Total Length of Fwd Packets,4,TotLen Fwd Pkts,False,True
+5,Total Length of Bwd Packets,5,TotLen Bwd Pkts,False,True
+6,Fwd Packet Length Max,6,Fwd Pkt Len Max,False,True
+7,Fwd Packet Length Min,7,Fwd Pkt Len Min,False,True
+8,Fwd Packet Length Mean,8,Fwd Pkt Len Mean,False,True
+9,Fwd Packet Length Std,9,Fwd Pkt Len Std,False,True
+10,Bwd Packet Length Max,10,Bwd Pkt Len Max,False,True
+11,Bwd Packet Length Min,11,Bwd Pkt Len Min,False,True
+12,Bwd Packet Length Mean,12,Bwd Pkt Len Mean,False,True
+13,Bwd Packet Length Std,13,Bwd Pkt Len Std,False,True
+14,Flow Bytes/s,14,Flow Byts/s,False,True
+15,Flow Packets/s,15,Flow Pkts/s,False,True
+16,Flow IAT Mean,16,Flow IAT Mean,True,False
+17,Flow IAT Std,17,Flow IAT Std,True,False
+18,Flow IAT Max,18,Flow IAT Max,True,False
+19,Flow IAT Min,19,Flow IAT Min,True,False
+20,Fwd IAT Total,20,Fwd IAT Tot,False,True
+21,Fwd IAT Mean,21,Fwd IAT Mean,True,False
+22,Fwd IAT Std,22,Fwd IAT Std,True,False
+23,Fwd IAT Max,23,Fwd IAT Max,True,False
+24,Fwd IAT Min,24,Fwd IAT Min,True,False
+25,Bwd IAT Total,25,Bwd IAT Tot,False,True
+26,Bwd IAT Mean,26,Bwd IAT Mean,True,False
+27,Bwd IAT Std,27,Bwd IAT Std,True,False
+28,Bwd IAT Max,28,Bwd IAT Max,True,False
+29,Bwd IAT Min,29,Bwd IAT Min,True,False
+30,Fwd PSH Flags,30,Fwd PSH Flags,True,False
+31,Bwd PSH Flags,31,Bwd PSH Flags,True,False
+32,Fwd URG Flags,32,Fwd URG Flags,True,False
+33,Bwd URG Flags,33,Bwd URG Flags,True,False
+34,Fwd Header Length,34,Fwd Header Len,False,True
+35,Bwd Header Length,35,Bwd Header Len,False,True
+36,Fwd Packets/s,36,Fwd Pkts/s,False,True
+37,Bwd Packets/s,37,Bwd Pkts/s,False,True
+38,Min Packet Length,38,Pkt Len Min,False,True
+39,Max Packet Length,39,Pkt Len Max,False,True
+40,Packet Length Mean,40,Pkt Len Mean,False,True
+41,Packet Length Std,41,Pkt Len Std,False,True
+42,Packet Length Variance,42,Pkt Len Var,False,True
+43,FIN Flag Count,43,FIN Flag Cnt,False,True
+44,SYN Flag Count,44,SYN Flag Cnt,False,True
+45,RST Flag Count,45,RST Flag Cnt,False,True
+46,PSH Flag Count,46,PSH Flag Cnt,False,True
+47,ACK Flag Count,47,ACK Flag Cnt,False,True
+48,URG Flag Count,48,URG Flag Cnt,False,True
+49,CWE Flag Count,49,CWE Flag Count,True,False
+50,ECE Flag Count,50,ECE Flag Cnt,False,True
+51,Down/Up Ratio,51,Down/Up Ratio,True,False
+52,Average Packet Size,52,Pkt Size Avg,False,True
+53,Avg Fwd Segment Size,53,Fwd Seg Size Avg,False,True
+54,Avg Bwd Segment Size,54,Bwd Seg Size Avg,False,True
+55,Fwd Avg Bytes/Bulk,55,Fwd Byts/b Avg,False,True
+56,Fwd Avg Packets/Bulk,56,Fwd Pkts/b Avg,False,True
+57,Fwd Avg Bulk Rate,57,Fwd Blk Rate Avg,False,True
+58,Bwd Avg Bytes/Bulk,58,Bwd Byts/b Avg,False,True
+59,Bwd Avg Packets/Bulk,59,Bwd Pkts/b Avg,False,True
+60,Bwd Avg Bulk Rate,60,Bwd Blk Rate Avg,False,True
+61,Subflow Fwd Packets,61,Subflow Fwd Pkts,False,True
+62,Subflow Fwd Bytes,62,Subflow Fwd Byts,False,True
+63,Subflow Bwd Packets,63,Subflow Bwd Pkts,False,True
+64,Subflow Bwd Bytes,64,Subflow Bwd Byts,False,True
+65,Init_Win_bytes_forward,65,Init Fwd Win Byts,False,True
+66,Init_Win_bytes_backward,66,Init Bwd Win Byts,False,True
+67,act_data_pkt_fwd,67,Fwd Act Data Pkts,False,True
+68,min_seg_size_forward,68,Fwd Seg Size Min,False,True
+69,Active Mean,69,Active Mean,True,False
+70,Active Std,70,Active Std,True,False
+71,Active Max,71,Active Max,True,False
+72,Active Min,72,Active Min,True,False
+73,Idle Mean,73,Idle Mean,True,False
+74,Idle Std,74,Idle Std,True,False
+75,Idle Max,75,Idle Max,True,False
+76,Idle Min,76,Idle Min,True,False
