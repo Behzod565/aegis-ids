@@ -3,7 +3,7 @@
 
 AEGIS-IDS is a defensive, research-oriented platform for studying network intrusion detection using supervised learning, anomaly detection, explainable AI, uncertainty estimation, and distribution-shift analysis.
 
-> **Project status:** Research phases 3–14 completed. The platform includes a frozen multiclass classifier, evaluation pipeline, robustness and calibration analyses, explainability experiments, and inference API.
+> **Project status:** Research phases 3–16 completed. The platform includes a frozen multiclass classifier, evaluation pipeline, robustness and calibration analyses, explainability experiments, limited external-sample evaluation, feature-semantics auditing, and inference API.
 
 ## Research direction
 
@@ -50,28 +50,31 @@ aegis-ids/
 │   └── tests/
 ├── frontend/
 │   └── src/
+│       ├── charts/
 │       ├── components/
+│       ├── hooks/
 │       ├── layouts/
 │       ├── pages/
-│       ├── charts/
-│       ├── hooks/
 │       ├── services/
-│       └── types/
+│       ├── types/
+│       └── utils/
 ├── ml/
-│   ├── preprocessing/
-│   ├── supervised/
 │   ├── anomaly/
-│   ├── hybrid/
-│   ├── explainability/
 │   ├── calibration/
 │   ├── drift/
-│   └── evaluation/
+│   ├── evaluation/
+│   ├── explainability/
+│   ├── hybrid/
+│   ├── preprocessing/
+│   └── supervised/
+├── models/
+├── reports/
 ├── research/
+├── scripts/
 ├── data/
 │   ├── raw/
 │   └── processed/
-├── docs/
-├── tests/
+├── requirements.txt
 └── README.md
 ```
 
@@ -101,7 +104,7 @@ npm run dev
 
 Start with [CIC-IDS2017](https://www.unb.ca/cic/datasets/ids-2017.html). Potential later evaluation datasets include [UNSW-NB15](https://research.unsw.edu.au/projects/unsw-nb15-dataset) and [CSE-CIC-IDS2018](https://www.unb.ca/cic/datasets/ids-2018.html).
 
-Do not commit raw datasets or trained model artifacts. Record dataset provenance, preprocessing choices, split strategy, and experiment configuration.
+Raw datasets and processed dataset files are excluded from Git. The frozen Phase 3 inference model is currently version-controlled so the API can load it; its checksum is recorded in `models/phase3_hist_gradient/model.sha256`. Record dataset provenance, preprocessing choices, split strategy, and experiment configuration.
 
 ## Research integrity
 
@@ -115,9 +118,11 @@ Do not commit raw datasets or trained model artifacts. Record dataset provenance
 
 ## Current milestone
 
-**Completed:** Research phases 3–14. See `reports/phase14_research_synthesis.md` for consolidated findings.
+**Completed:** Research phases 3–16. See `reports/phase14_research_synthesis.md` for the earlier consolidated synthesis, `reports/phase15_external_generalization_report.md` for the limited external evaluation, and the Phase 16 reports for feature-semantics and mapping audits.
 
-**Phase 15 completed:** one-sample external evaluation on CSE-CIC-IDS2018 is documented in `reports/phase15_external_generalization_report.md`. Results are limited to that sample.
+**Phase 15:** One sample from CSE-CIC-IDS2018 was evaluated. This is preliminary evidence only; it does not establish generalization to the full dataset or other environments. Observed attack recall was very low, so these results must not be presented as operational detection performance.
+
+**Phase 16:** Feature-name and alias alignment were audited. Matching names or CSV positions do not establish identical feature formulas or extraction semantics. Exact CICFlowMeter versions and several extraction details remain unverified. No causal explanation for the external performance result is established.
 
 ## Dataset provenance and attribution
 
@@ -177,7 +182,7 @@ The held-out test results must not be used for further tuning.
 
 ## Research limitations
 
-- Experiments use CIC-IDS2017; external generalization remains untested.
+- External evaluation is limited to one CSE-CIC-IDS2018 sample; broader external generalization remains unestablished.
 - Synthetic missingness does not establish real-world robustness.
 - Local feature ablation is prediction sensitivity, not causal attribution.
 - Aggregate calibration metrics can conceal class-specific overconfidence.
